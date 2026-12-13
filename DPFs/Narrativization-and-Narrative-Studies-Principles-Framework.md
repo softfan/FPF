@@ -2,6 +2,8 @@
 
 **DocID:** `NSTD` within **FPF Library**.
 
+An author chooses what their audience should discover and how the telling will let them discover it. A witness account can reveal what a participant knew before acting. A fictional continuation gives the author room to invent what a character discovers. A lesson can prepare a reader to make a choice on the next page. These purposes guide what the author preserves, invents or discloses, and in what order.
+
 > **Framework family:** Domain Principle Framework (NSTD)
 > **License:** Original framework content by Anatoly Levenchuk is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); third-party material retains its own terms.
 
@@ -16,10 +18,10 @@ Use the practical entries to locate a problem, the Architectural Reference to se
 | [NSTD.Reference:1](#nstdreference1---problem-frame-and-shared-difficulty) | Problem frame and shared difficulty | Architectural explanation |  |
 | [NSTD.Reference:2](#nstdreference2---solution-and-connected-use) | Solution and connected use | Architectural explanation |  |
 | [NSTD.Reference:3](#nstdreference3---shared-distinctions-and-conditions) | Shared distinctions and conditions | Architectural explanation |  |
-| [NSTD.Reference:4](#nstdreference4---architectural-rationale-forces-and-performance-across-levels) | Architectural Rationale, forces and performance across levels | Architectural explanation |  |
+| [NSTD.Reference:4](#nstdreference4---how-narrative-choices-affect-what-the-reader-can-understand) | How narrative choices affect what the reader can understand | Architectural explanation |  |
 | [NSTD.Reference:5](#nstdreference5---evaluation-typical-failures-and-consequences) | Evaluation, typical failures and consequences | Architectural explanation |  |
 | [NSTD.Reference:6](#nstdreference6---source-synthesis-coverage-and-relations) | Source synthesis, coverage and relations | Architectural explanation |  |
-| [NSTD.Reference:7.1](#nstdreference71---case-a---fpf-learning-route-probe-with-seminar-carrier) | Case A - FPF Learning Route Probe With Seminar Carrier | Architectural explanation |  |
+| [NSTD.Reference:7.1](#nstdreference71---case-a---fpf-learning-route-probe-with-seminar-carrier) | Case A — Place a distinction before learners need it | Worked seminar design | Choose what the opening slides must establish for a later exercise. |
 | [NSTD.Reference:7.2](#nstdreference72---case-b---franchise-continuation-storycraft) | Case B - Franchise Continuation Storycraft | Architectural explanation |  |
 | [NSTD.Reference:7.3](#nstdreference73---case-c---homotopy-theory-explanation) | Case C - Homotopy Theory Explanation | Architectural explanation |  |
 | [NSTD.Reference:7.4](#nstdreference74---case-d---live-event-commentary) | Case D - Live Event Commentary | Architectural explanation |  |
@@ -222,7 +224,7 @@ A displayed sequence may show one route through a branching or constrained struc
 
 Voice and focalization concern the presentation. The writer, listener and organizational participant have roles in actual work. When attributing an act, authority or responsibility, establish the participant and any relevant assignment. Use the precise system-role or Work description where attribution depends on it.
 
-## NSTD.Reference:4 - Architectural Rationale, forces and performance across levels
+## NSTD.Reference:4 - How narrative choices affect what the reader can understand
 
 Changing order can expose or obscure a causal gap. Changing viewpoint can reveal one participant’s knowledge while concealing another’s. Suspense may hold attention while delaying a prerequisite. Compare the intended use, selected relations, expression and what the reader could or did recover. Return a missing cause to the factual evidence or fictional construction it needs.
 
@@ -270,7 +272,7 @@ Use a case to develop a narrative or examine a difficulty in an existing one. A 
 
 ### NSTD.Reference:7.1 - Case A - FPF Learning Route Probe With Seminar Carrier
 
-A seminar or slide series is being designed to teach readers to apply FPF patterns. A complete course is a teaching publication in its own right. A pattern may contain a worked example of how to teach it.
+A seminar author wants learners to decide which claim a record supports. What must the first slides make available before learners try that choice themselves? The author uses one shift log for two questions. It records that a pump stopped at 10:12. When was the stop recorded? The timestamp answers. What caused it? Several faults could produce the same entry. Showing how the same record answers one question and leaves another open prepares learners to judge a new log entry. The case illustrates how to order a lesson. A complete course is a teaching publication in its own right.
 
 The example draws on NSTD.1, NSTD.2, NSTD.3, NSTD.5, NSTD.6 and NSTD.8.
 
@@ -307,7 +309,7 @@ Identify the established canon, premise, theme, character motives, causal relati
 
 The possible future of the fictional world is constrained by the selected canon or local premises. Compare proposals directly with those sources, using an architecture description where the work actually relies on one.
 
-Choose when events occur, where the narrative discloses them and which clues it offers earlier. A delayed disclosure can sustain interest. A missing means of action can make the proposed event impossible.
+To separate the order of events from the order of disclosure, suppose the earlier novel established that only the captain's key can unlock the archive. The sequel may open with the archive already unlocked and reveal the transfer of the key two scenes later. For that transfer to explain how the archivist opened it, it must occur before the unlocking in the story's chronology. Moving only the disclosure preserves the explanation; moving the transfer itself past the unlocking calls for another means consistent with the canon. A delayed disclosure can sustain interest. A missing means of action can make the proposed event impossible.
 
 For a proposed plot, the author might proceed as follows.
 
@@ -329,7 +331,7 @@ If the continuation contradicts canon, revisit the relevant premise or event. If
 
 ### NSTD.Reference:7.3 - Case C - Homotopy Theory Explanation
 
-An expositor wants learners to follow a mathematical construction through definitions, examples and dependencies that a graph may show together.
+An expositor wants learners to distinguish a drawing of two paths from a homotopy between them. In the plane, draw the paths (t, 0) and (t, t(1 − t)) for 0 ≤ t ≤ 1. They start and end together. How could one path deform continuously into the other while keeping both endpoints fixed? Introduce a second parameter s and take H(t, s) = (t, s t(1 − t)). Increasing s from 0 to 1 supplies the intermediate paths. Continuity and the values at t = 0 and t = 1 justify the claim. The drawing can motivate the choice before the learner reads the definition. If the paths must stay in a smaller region, the same formula requires checking where its intermediate points lie.
 
 The case uses NSTD.1, NSTD.2, NSTD.3, NSTD.5 and NSTD.6. NSTD.8 helps arrange the content when a series of lessons is needed.
 
@@ -569,7 +571,7 @@ NarrativePurposeIntake@Context:
   renderingMediationMode: direct-source-structure | architecture-mediated | mixed
   architectureMediationRef?:
   sourceDefinitionOrConstraintRef?:
-  renderingContribution?:
+  renderingContribution?: proposed or assigned work on the account, or which part a contributor actually supplied, as needed
   narrativeVoiceOrViewpoint?:
   generatedDraftInspectionRef?:
   intendedReaderOrListener:
@@ -588,7 +590,7 @@ Use the following prompts where a choice remains open.
 
 1. Start with a difference the reader needs to recognize, an experience the work should invite or a choice the reader will face. Select material and relations that bear on it. For a factual or hypothetical account, make past events, live observations and proposals distinguishable wherever that matters. For fiction, keep the premises the brief fixes and make the creative choices it leaves open.
 2. If the narrative uses an architecture description, decision or observation, let the reader find the source whose structure or claim matters to that use. A direct explanation can refer straight to the subject material.
-3. Identify who is writing or supplying the account and who will use it. Use `NSTD.4` for a consequential choice of voice or viewpoint and `NSTD.7` for planning or inspecting generated text. Use `A.2` or `A.2.1` for a precise system-role or assignment claim. Use A.13 and A.15.1 when the claim needs precise attribution of a dated Work occurrence.
+3. Identify who will use the account and what needs to be known about its preparation. A role in `renderingContribution` can identify whom the plan considers eligible to prepare part of the account. To decide who can deliver it under the actual conditions, consider the access, time and skill the work requires. An agreed assignment can identify who is to prepare a particular part. To say who supplied a finished passage, trace the passage to the actual contributor and identify any tool that helped produce it. A finished text can warrant a judgement about its content while leaving its author open. Use `NSTD.4` for a consequential choice of voice or viewpoint and `NSTD.7` for planning or inspecting generated text. Use `A.2` or `A.2.1` for a precise system-role or assignment claim. Use A.13 and A.15.1 when the claim needs precise attribution of a dated Work occurrence.
 4. Test the selection against the reader’s purpose. Hold a reported part fixed and change how it fits the whole. Then try holding the summary fixed while changing a detail it leaves out. If either change alters the requested answer or the grounds the reader needs, include the relevant relationship, establish it from a usable source or mark the limit. Stop when the selected material suffices. Revisit these choices if the purpose or material changes.
 5. Read the draft with the listener's or reader's purpose in mind. What would a reader who followed it successfully be ready to understand or do? Compare that result with the original purpose, including any question about a whole, its parts or the relation between them. This can reveal a change of subject even when readers report no difficulty. If the work depends on a particular reading, establish what that reader understood and what else they knew or used. Apply `F.19:4.4` to a proposed warning. The optional `likelyMisreading?` field can preserve a consequential inference and its grounds for a collaborator.
 6. Identify where to find an omitted relation or what still needs investigation if the reader requires a stronger conclusion.
@@ -638,7 +640,7 @@ NarrativePurposeIntake@FPFLearningRoute:
   sourceStructureSelectionRationale: learners must reconstruct how a practitioner chooses and uses a pattern
   sourceTemporalPosture: prospective planned learning route over current source corpus
   renderingMediationMode: direct-source-structure unless architecture-of-FPF explanation is opened
-  renderingContribution: teacher or course designer
+  renderingContribution: proposed roles for selecting a route that learners can reconstruct — teacher or course designer
   intendedReaderOrListener: new FPF author or reviewer
   readerInterestOrUseHypothesis: the learner wants to use an appropriate pattern for a case
   intendedReaderOrListenerUse: reconstruct one pattern-use route and apply it to a new case
@@ -654,7 +656,7 @@ NarrativePurposeIntake@HomotopyExplanation:
   sourceStructureSelectionRationale: learner needs an intuitive route that preserves formal boundaries
   sourceTemporalPosture: retrospective or atemporal explanation over existing mathematical material
   renderingMediationMode: direct-source-structure unless a teaching architecture is explicitly used
-  renderingContribution: teacher, explainer, or tool-assisted author
+  renderingContribution: proposed roles for linking the intuitive diagram to the formal statement — teacher, explainer or tool-assisted author
   intendedReaderOrListener: learner who must later distinguish intuition from proof
   readerInterestOrUseHypothesis: learner needs recoverable dependency order and analogy boundary
   intendedReaderOrListenerUse: use examples and return to formal statements without treating metaphor as theorem
@@ -670,7 +672,7 @@ NarrativePurposeIntake@LiveCommentary:
   sourceStructureSelectionRationale: listener needs orientation during an unfolding event stream
   sourceTemporalPosture: live unfolding source with later refresh
   renderingMediationMode: direct-source-structure
-  renderingContribution: commentator or live analyst
+  renderingContribution: proposed roles for giving the account as play unfolds — commentator or live analyst
   narrativeVoiceOrViewpoint: live commentator voice following the unfolding event under `NSTD.4`
   intendedReaderOrListener: listener following the event and later checking the official event record
   readerInterestOrUseHypothesis: listener needs distinction between observation, inference, prediction, and official correction
@@ -687,7 +689,7 @@ NarrativePurposeIntake@FictionalContinuationProbe:
   sourceStructureSelectionRationale: the chosen action must remain intelligible under the characters' established commitments and the consequences of earlier events
   sourceTemporalPosture: prospective fictional source structure
   renderingMediationMode: direct-source-structure unless fictional organization or technology architecture is live
-  renderingContribution: story designer or tool-assisted writer
+  renderingContribution: proposed roles for developing the sequence under the selected premises — story designer or tool-assisted writer
   intendedReaderOrListener: private reviewer of storycraft plan
   readerInterestOrUseHypothesis: reviewer needs to see whether continuity and agency survive the route
   intendedReaderOrListenerUse: private design critique, not publication
@@ -726,7 +728,7 @@ NarrativePurposeIntake@FPFSeminarOrientation:
   sourceStructureSelectionRationale: the story needs a decision its audience cares about and a reason the selected method could help
   sourceTemporalPosture: prospective planned learning route over current FPF source corpus
   renderingMediationMode: direct-source-structure
-  renderingContribution: seminar author
+  renderingContribution: the seminar author selected the team's decision about its next order as the opening
   intendedReaderOrListener: new FPF practitioner; team lead evaluating local adoption
   readerInterestOrUseHypothesis: reader wants a first usable route through FPF without learning every pattern first
   intendedReaderOrListenerUse: decide whether this method is worth trying on a question in their own work
@@ -743,7 +745,7 @@ For the motivating story, examine whether its audience can recognize the decisio
 For a seminar draft produced with an LLM, specify the relevant contributions separately.
 
 ```text
-renderingContribution: course-author or generator-operator role; recover the actual system, role assignment, and Work separately when those claims are made
+renderingContribution: the generator supplied a draft. Attribute selection of passages or revision of the draft to a particular participant when the production history establishes it
 narrativeVoiceOrViewpoint: teacher-facing explanatory voice under NSTD.4
 generatedDraftInspectionRef: the NSTD.7 case that identifies the generated draft, source comparison and acceptance for its intended use; C.35 applies only when the result informs architecture work
 ```
@@ -820,7 +822,7 @@ Check whether the proposed account omits a material counterexample or a serious 
 | `CC-NSTD1-1` | The selection serves the reader’s purpose. Where reliance on the account requires fidelity, an adequate comparison identifies what it preserves from the source. |
 | `CC-NSTD1-2` | The selection serves the reader’s question. Where the question depends on how parts fit together, the source and account support that connection at the scale needed for the answer. Details that the account combines can share the answer and any grounds the reader needs. |
 | `CC-NSTD1-3` | Past, live, proposed or fictional status and any intervening description are clear wherever they change interpretation. |
-| `CC-NSTD1-4` | Writing contribution, narrative viewpoint and intended reader are distinguishable when needed. Precise system-role, assignment or dated Work claims receive their own grounds only when asserted. |
+| `CC-NSTD1-4` | A reader can identify what the record says about preparation, the viewpoint expressed and the intended audience. Where attribution matters, the account identifies the actual contribution and its grounds. A role can identify an eligible contributor. Specific assignment and dated Work claims have their own grounds. |
 | `CC-NSTD1-5` | The intended use supplies enough direction to choose or improve the account, including an expressive aim when that is the task. |
 | `CC-NSTD1-6` | A correction aimed at a plausible misleading inference has grounds and a useful consequence under `F.19:4.4`. Preserve those grounds when another use relies on them. |
 | `CC-NSTD1-7` | Additional evidence, ethics, authority or production-history claims have the grounds their actual use requires. |
@@ -1041,14 +1043,7 @@ A continuation can present scenes for suspense. Establish what the chosen events
 
 A scientific account can build tension around a failed attempt, a surprising measurement and a revised hypothesis. If the explanation remains uncertain, keep the unresolved alternative in view. Identify the calculations, proposed mechanisms and experimental observations needed to check the resulting claims.
 
-An architecture explanation can be repaired as follows.
-
-1. Initial symptom: "The team first tried A, then B, and finally discovered the right architecture."
-2. Identify the inference the sentence invites. It treats the last design in time as the right one.
-3. Recover the relevant candidates, criteria, rejected alternatives and the decision basis or operating observations that actually exist.
-4. Present the problem, alternatives and trade-off. Use a separate sequence if the implementation order matters.
-5. Identify consequential omissions, such as a lower-level exception or an alternative outside the chosen scope.
-6. Refer to the architecture description, candidate comparison or decision record for the particular structure, trade-off or authorized decision the reader needs.
+For the repair in [NSTD.2:5.2](#nstd252---before-and-after-repair-architecture-order), the decision record supplies what the teams accepted. A maintainer investigating a delayed request may instead need the client’s exception path and the order of the deployed calls. Use that sequence for the incident account and keep the design trade-off available for the question about the choice.
 
 For a mathematics lesson, the corresponding revision might run as follows.
 
@@ -1196,6 +1191,7 @@ Examine how a connector works in its sentence before choosing a repair.
 | "had to" | Which condition makes the action necessary, and under which alternatives? | Name that condition or replace necessity with the supported choice. |
 | "wanted" or "decided" | Whose motive or decision is asserted, and is it factual, fictional or interpretive? | Clarify the participant and grounds. Use `NSTD.4` when viewpoint or attribution causes the ambiguity. |
 | "shows that" | What does the observation, argument or example establish? | Match the conclusion to its grounds. Use `A.10` when the connection to the evidence needs recovery or must be reproducible. |
+
 A proof may be presented as a sequence of questions and inferences, and an architecture choice as a comparison of trade-offs. If you invent a scene of discovery to illustrate a proof, distinguish the imagined events from the premises and inferences that establish the result.
 
 Derive the reconstruction from the reader’s job. The task may supply a kind of connection and still leave the reader to identify which events it connects or what supports it. Leave open whichever of these choices the reader is to make. Name the connection itself when the job is to explain one already identified. Each question below leaves some work to the reader. Choose its wording according to which connection the reader is to identify or explain.
@@ -1605,7 +1601,7 @@ Compare a literal account or another viewpoint when the comparison helps. For th
 #### NSTD.4:5.4 - FPF owner teaching
 
 
-Viewpoint selects and highlights structure for a use. An architect's view, a narrator's voice and a protagonist's function can help recover different aspects of the same case. When a real agency, assignment, capability or responsibility claim matters, recover that claim separately under its applicable definition.
+When editing a narrative, ask what the chosen viewpoint lets the audience see and what would support a claim about who acted. An architect can describe a design trade-off, a narrator can bring one participant's experience into view, and a fictional protagonist can make a choice under the story's premises. If the account attributes a real decision, responsibility or capability to someone, identify the role or assignment at issue and the evidence for that attribution.
 
 “The architecture wants to reduce coupling” may express a criterion favouring fewer dependencies at an accepted cost. For a claim about the choice, identify who decided under the relevant authority and what they chose. Under A.2.1 an assignment relates its holder System to the assigned local role kind within its stated scope. The decision record can establish which option was selected.
 
@@ -1706,7 +1702,7 @@ In both versions, choose the intended relationship, use the expressions relevant
 
 #### NSTD.4:5.6 - Unlike entry: make a new fictional narrator
 
-A writer has no prior voice to imitate. The scene premise is that a novice night guard finds an unexpected key; the writer wants guarded curiosity, with the narrator reluctant to admit fear. Two trials use the same event:
+A writer has no prior voice to imitate. The scene premise is that a novice night guard finds an unexpected key; the writer wants guarded curiosity, with the narrator reluctant to admit fear. Both drafts begin with the discovery. The second lets the guard’s next actions reveal how the discovery feels.
 
 > An unexpected key was discovered at 02:10. Its origin remained unknown.
 
@@ -1852,6 +1848,7 @@ Select the further question by the reader’s use.
 | Care about a problem | Does the device clarify the stakes and available choices? | Examine a relevant affected-party or manipulation concern through `D.1`–`D.5`. |
 | Believe a claim | Are belief and confidence appropriate to its grounds? | Inspect the source; use `A.10` when the source-to-use account is implicit or must remain replayable, and `B.3` for an actual named assurance claim. |
 | Decide or act | Does the account preserve the conditions and alternatives needed for that choice? | Use the method for the actual decision if a decision is required. Its holder needs the relevant authority. |
+
 When readers leave early, their responses or access conditions can help locate the difficulty. A different opening, example, rhythm or viewpoint may help. When they become overconfident, check whether the account omits a condition, presents a hypothesis as settled or overlooks another source of the belief. Change the passage if its contribution to the problem is established.
 
 Artistic language can carry atmosphere, felt experience or expression. A memorial may chiefly need that quality. A technical explanation may depend on a condition its metaphor obscures. Examine language-state facets when they help settle the relevant difficulty.
@@ -1937,7 +1934,9 @@ Compare the intended effect with the information the reader needs. An editorial 
 
 Identify which reader and activity matter. Interest in an unresolved problem can help a reader explore it while leaving the grounds for belief and choice visible.
 
-A plain version of the workload case is “When demand changes, check whether the workload assumptions still hold before reusing the checklist.” The story adds a team caught in that mismatch. Compare whether each version gives the reader the changed assumption and the next relevant check. An expert can identify those differences in the text. Observed attention, memory or a claim that the story caused an improvement need evidence bearing on that outcome. A small expressive gain may justify the longer version, and a sufficient plain explanation can stand.
+Suppose a handbook teaches when a familiar procedure can be reused. A reader can identify the result to protect, recover the condition that made a particular step adequate, then examine whether the changed conditions affect its ability to deliver that result. Where the step still suffices, the reader has grounds to retain it. Where the result no longer follows, they can qualify the promise or find a step that supplies the missing contribution.
+
+An opening scene in which a team follows its checklist as demand changes can raise that difficulty. Once the reader sees the question that recurs elsewhere, give them the reasoning they will need for their own decision. In the team's story, steady demand was an assumption of the old checklist. Recounting the eventual repair at length can settle what this team did while leaving another reader to guess what to examine in a different job. Compare the scene and its continuation with a plain explanation of the same judgement. An expert can identify which relations each treatment supplies. Observed attention, memory or a claim that the story caused an improvement need evidence bearing on that outcome. A small expressive gain may justify the longer version, and a sufficient plain explanation can stand.
 
 A science communicator can use tension around a measured result with several live explanations. Preserve the measurement, its scope and the open alternatives. If readers use the account in a policy argument, establish which inference the scientific evidence supports. An actual policy decision has additional conditions and a decision holder.
 
@@ -1947,14 +1946,12 @@ A franchise continuation can use suspense, raised stakes or identification for t
 
 In live commentary, excitement can keep attention on an unfolding play. Identify the observed event, the score, any tactical inference and what awaits an official ruling. The unresolved outcome can itself supply the suspense.
 
-The following examples show how a device can help or obstruct a particular use.
+For tension and analogy, use the comparisons in [NSTD.5:5.3](#nstd553---engagement-device-selection-matrix). The following choices concern what the reader will expect, retain or be able to consult.
 
 | Device | Good use | Failure mode | Repair |
 | --- | --- | --- | --- |
-| Hook | Raises a question the account helps the reader answer or explore. | Promises a particular answer the material never supplies. | Change a hook the author chose. When the commission requires the promised answer, supply its grounds or identify what remains open. |
-| Tension | Keeps an unresolved relation worth following. | Presents a disputed explanation as a settled outcome. | Retain the live alternative and its grounds. |
+| Hook | Raises a question the account helps the reader answer or explore. In a lesson, an opening incident can make a recurring difficulty worth investigating. | The story promises an answer it never gives, or resolves this episode while leaving unexplained the way of working the reader came to learn. | Supply the promised grounds or identify what remains open. When the lesson teaches a method, bring the reader from the opening question to how someone can work on a different case, then use the longer episode for the part it demonstrates. |
 | Identification | Helps readers experience a viewpoint. | Sympathy hides another affected participant or relevant alternative. | Restore the missing viewpoint or alternative where the intended decision needs it. |
-| Analogy | Makes abstract structure graspable. | Replaces definition or proof boundary. | State where analogy stops and source returns. |
 | Repetition | Keeps an easily lost relation available. | Repeats a slogan that obscures the relation. | Repeat the meaningful distinction; add a reconstruction attempt when learning calls for it. |
 | Compression | Can make a passage usable in the available time. | Removes a distinction the reader needs at a later choice. | Retain the distinction or give the reader access to it before that choice. If the material supports only a narrower account, state its reach and return any outstanding part of the commission. Use `A.6.3.CSC` for a question about the allowed coarsening. |
 | Literary style | Supports pacing, atmosphere or a felt experience. | Its appeal is used to vouch for a factual claim or for quality under another criterion. | Identify the intended expressive result and the basis for any stronger claim. Use language-state or quality guidance where that question remains open. |
@@ -2312,7 +2309,7 @@ The judgement asserts liking and recall of the main point. It leaves open the ev
 
 After evaluation statement:
 
-> For onboarding, assume learners can reconstruct the ordinary route for using the pattern. A numerical amount still needs a defined set of relations, conditions and evidence. Readers can use the handout for the familiar case. For the assigned new case, two slogans give no usable route to conditions that readers must consult. Source-return readiness is at most `2` for that use. Engagement boundedness is `4` because the constructed story invites comparison of workloads and preserves the conditions needed for that choice. If the task includes repair, add usable directions to those two sources first.
+> For onboarding, assume learners can reconstruct the ordinary route for using the pattern. A numerical amount still needs a defined set of relations, conditions and evidence. On that assumption the handout serves a request to retrace the familiar route. To assess whether learners can use it to do the work, examine what they produced for that case and which choices the handout supplied. For the assigned new case, two slogans give no usable route to conditions that readers must consult. Source-return readiness is at most `2` for that use. Engagement boundedness is `4` because the constructed story invites comparison of workloads and preserves the conditions needed for that choice. If the task includes repair, add usable directions to those two sources first.
 
 For an improvement under `E.23`, add those two references and compare whether readers can now locate the applicable conditions under the intended support. Revisit structural recovery if changed access or wording can affect it. Reuse a previous amount only with its selection, scale, conditions and evidence. A quality label of `4` provides no numerator or denominator.
 
@@ -2582,11 +2579,11 @@ Before:
 
 > The generated outline sounds coherent and covers all important ideas, so it can be used as a DPF learning route.
 
-Here the seminar brief asks learners to choose a source pattern and use it on an unfamiliar case. Suppose the outline explains the relevant patterns but gives each exercise the heading of the pattern to apply. Inspecting the exercise already establishes who selected the pattern.
+Here the seminar brief asks learners to choose a source pattern and use it on an unfamiliar case. Suppose the outline explains the relevant patterns but gives each exercise the heading of the pattern to apply. The heading tells learners who see it which pattern to apply. The brief may have specified the choice, the generator may have made it, or an editor may have added it. To attribute it, examine the work that produced the heading. A learner who chose a pattern before seeing the heading may have evidence of that earlier choice.
 
 After:
 
-> Learners can use the named pattern to work on each case. The outline still supplies the choice they must make in their next job. Keep the explanations, then give learners another incident account, the next engineer’s question and the available records. Ask them to prepare the account that engineer needs. Make the patterns and ordinary references available. Let the learner select a pattern and use it before discussing the author’s choice. NSTD.8 helps arrange that practice. NSTD.6 can assess the revised route against both parts of the brief. To report what a learner actually chose and did, use that learner’s work with the help available.
+> Learners can use the named pattern to work on each case. The outline still supplies the choice they must make in their next job. Keep the explanations, then give learners another incident account, the next engineer’s question and the available records. Ask them to prepare the account that engineer needs. Make the patterns and ordinary references available. Let the learner select a pattern and use it before discussing the pattern named in the earlier exercise. NSTD.8 helps arrange that practice. NSTD.6 can assess the revised route against both parts of the brief. To report what a learner actually chose and did, use that learner’s work with the help available.
 
 
 
@@ -2753,6 +2750,8 @@ A topic heading can tell learners which method to use. Success inside that block
 
 Design the transition the learner needs and connect it to its next use. If learners must interpret unfamiliar material, teach them how to develop and compare interpretations through NSTD.9. When independent selection is the aim, leave that choice to them and give them an opportunity to use feedback on their reasoning. For story construction, use NSTD.10. A workable scene under fixed premises may fulfil the assignment. Let learners revise the scene under a changed premise when that is part of what they must learn. A narrative lesson on a proof or technical method takes its operations and criteria from that subject.
 
+When a narrative teaches reasoning, the reader needs to encounter a question while its answer is still open. A story that gives a professional the right answer first can leave a newcomer guessing which idea prompted the search, which objects to inspect and how the evidence decided the issue. For a course on making commitments, a scene could open with a planner asked to promise two deliveries. Let the planner consider how the two jobs fit together, ask which operations need the same loading bay and trace when it is occupied. A feasible joint schedule supports both dates under its assumptions. Two schedules each using the bay during the same hour cannot jointly justify them. At a later point give the reader a different commission before identifying its common difficulty: can a music school promise two rehearsals that afternoon? The reader can investigate who or what each rehearsal actually requires, consider whether either time can move and explain what would warrant the promise. The author’s choice is where in the sequence to reveal the shared dependency. The music school’s staffing and timetable supply the grounds for its own answer. [E.7, showing how a practitioner finds the relevant things and relations](https://fpf.tools/E.7:4.1)
+
 A course team may want a note connecting several lessons, comparing versions or keeping their source relations traceable. Use the fields its work needs.
 
 ```text
@@ -2854,13 +2853,13 @@ For improvement across runs, use a suitable NSTD.6 assessment of the affected ve
 #### NSTD.8:5.1 - Worked learning route: FPF onboarding
 
 
-A seminar, tutorial or exercise sequence could use the design below. Each teaching move prepares an identifiable learner action.
+A seminar, tutorial or exercise sequence could use the design below. Each teaching move prepares an identifiable learner action. One opening scene can make *EntityOfConcern* useful in dialogue. A resident tells a technician, “Does this test sheet go with the valve we installed?” To a fellow resident she gives the reasoning: “The serial number makes the removed valve the subject of the pressure claim on this sheet. To accept the replacement, I’ll look up the test of the valve we fitted.” The technician can answer the practical question. The fellow resident can take the same question about subject and evidence to another project. When the story itself named the relevant category, the next exercise can show what the learner does with it; a fresh, unlabelled question leaves its selection to the learner.
 
 ```text
 LearningNarrativeRoute@FPFOnboarding:
   learnerUse: select and apply one FPF pattern under the conditions of a new case
   sourceArchitectureRef: the pattern language, its organization of source patterns, and the collected FPF publication
-  sourceSpineRefs:
+  sourceRelationsNeeded:
     - `EntityOfConcern`
     - problem frame
     - forces
@@ -2881,15 +2880,15 @@ LearningNarrativeRoute@FPFOnboarding:
   interleavingPlanRefs:
     - return to `EntityOfConcern` after forces, solution, and quality checks
     - mix cases requiring a choice among the newly introduced and earlier methods
-    - revisit source-return boundary in examples from at least two domains
+    - use cases from at least two fields to decide when the lesson's account gives enough grounds and when the original source is needed
   spacingOrRetrievalScheduleRefs:
     - short delayed retrieval at the start of the next session
     - choose among neighbouring methods after intervening material
     - final transfer task with no block label
   reconstructionTasks:
-    - name the source pattern section behind each story beat
+    - identify which passage of the pattern supports each step of the story
     - choose the governing pattern for a new case and use it to produce the result the case calls for
-    - state one source-return condition
+    - name a question for which the story would send you back to its source and say what you would check there
   useOfEngagement: the failed-use story introduces the problem. A claim about an actual failure needs its own basis.
   evaluationRouteRef: `NSTD.6` learning-route rows
   improvementLoopInputRef: `E.23` when a comparison identifies a worthwhile improvement
@@ -2928,7 +2927,7 @@ The team could retain the topic map and teach the choice through the following s
 LearningNarrativeRoute@NarrativeMethodsForEngineering:
   learnerUse: engineer selects and applies narrative methods to explain different project situations
   sourceArchitectureRef: NSTD topic map and source pattern bodies
-  sourceSpineRefs:
+  sourceRelationsNeeded:
     - selected source structure
     - ordering rule
     - viewpoint and agency split
@@ -2942,12 +2941,12 @@ LearningNarrativeRoute@NarrativeMethodsForEngineering:
     - different project failure requiring ordering repair
     - return to first failure and add viewpoint risk
     - choose a narrative method in a mixed exercise and use it to repair or explain the engineering account
-    - delayed retrieval of source-return boundaries
+    - at a later session, recall when the explanation itself was sufficient and when the original source had to be consulted
     - produce an explanation of an unfamiliar engineering case using the method the learner selects
   interleavingPlanRefs:
     - once an earlier method is familiar, mix it with a current method when learners need to distinguish them
     - adjacent failure modes are compared side by side
-    - examples rotate across FPF seminar, architecture explanation, homotopy explanation, generated carrier, and live commentary
+    - use material from an FPF seminar, an architecture explanation, a homotopy lesson, an automatically generated account and live commentary
   spacingOrRetrievalScheduleRefs:
     - after the first session, open a later session with an unlabelled retrieval task on an earlier case
     - recall the object of concern, needed source and appropriate method at increasing delays
@@ -2962,11 +2961,13 @@ The NSTD topic map remains available for lookup. Returning to the methods under 
 
 #### NSTD.8:5.3 - Worked learning route: homotopy explanation
 
+A teacher of topology wants learners to use a drawing to discover what a mathematical claim depends on. When should the lesson introduce the definition of a permitted deformation? Begin with the drawing while the question is open. Before asking for a conclusion, give learners the definition and a way to use it to distinguish two spaces. The following lesson plan records that teaching choice.
+
 
 ```text
 LearningNarrativeRoute@HomotopyIntro:
   learnerUse: learner distinguishes intuitive deformation picture from formal definition and proof boundary
-  sourceSpineRefs:
+  sourceRelationsNeeded:
     - topological space
     - path
     - homotopy relation under constraints
@@ -2988,7 +2989,7 @@ LearningNarrativeRoute@HomotopyIntro:
   evaluationRouteRef: `NSTD.6` rows for ordering, language-state precision, and source return
 ```
 
-For example, draw a loop winding once around a missing point in the plane. Ask whether a continuous deformation inside that space can shrink the loop to a point. Its winding around the missing point prevents this. Fill the point back in and the loop can contract in the full plane. A learner who remembers the drawing can be asked which change in the allowed space changes the answer and why. The formal result supplies the criterion for judging their explanation.
+Draw a loop winding once around a missing point in the plane. Can it shrink continuously to a point while every stage stays inside that space? Its winding number about the missing point is nonzero. This number stays constant during any permitted deformation, while a constant loop has winding number zero. In the full plane the missing point is available again and contraction is possible. The teacher can now use the same drawing to ask which change in the allowed space changes the answer and why. A learner who gives the mathematical reason has done more than recognized the picture.
 
 
 
@@ -3004,7 +3005,9 @@ One short course uses an FPF seminar, a franchise continuation and a homotopy ex
 | 3 | Homotopy explanation | NSTD.2, NSTD.5, NSTD.6 | Which step needs a definition or proof beyond what the analogy supplies? |
 | 4 | Live commentary | NSTD.3, NSTD.6, G.11 | Which claims are supported now, and which would change with a later observation or official correction? |
 
-When learners see the method names, their explanations can show how they use those methods. To assess independent selection and repair in a new situation, give the new case without its method names or an equivalent cue. Ask them to choose, explain the relevant condition and make the repair. Record what help the task allowed and what they used.
+The four rows are the instructor’s plan. A displayed method name, or a prompt asking specifically for a definition or a source, has already directed part of the search. Use such a prompt while teaching the operation. Later, after work on a different subject, open an episode with what the recipient actually needs: “Can we publish this account of how the concert ended?” Leave the editor’s choice open. Give access to the recording, programme and accounts of participants without marking one as decisive. Ask how the learner would start and what they would look for. A question about who could observe the ending can guide the search towards the witness’s location and the limits of the recording. If the accounts instead agree about the ending and differ about why it happened, another inquiry may be appropriate. Have the learner revise the passage on the grounds they find.
+
+Return again later, this time with a reader who cannot follow a construction in a new technical manual. Give the learner access to the parts of the manual and the people involved. They decide whether to investigate the order of the steps, a missing relation, a change of viewpoint or some other difficulty. The author can then compare the chosen inquiry, the evidence sought and the resulting repair. Credit an independently selected approach only on those occasions where the topic, the materials presented and the facilitator’s words left the choice to the learner. HCD.10:4.4 guides the spacing of these opportunities. [E.7, grounding a transferable judgement](https://fpf.tools/E.7:4.1)
 
 
 
@@ -3165,7 +3168,7 @@ Return the supported account, any warranted alternatives or the precise question
 
 ### NSTD.9:2 - Problem
 
-To tell what happened, an interpreter groups occurrences, connects statements, selects a perspective and may supply assumptions. The resulting account can bring out a relation or obscure it. Compare the grouping with the original material. An outline extracted from the completed story already contains its author’s choices.
+To tell what happened, an interpreter groups occurrences, connects statements, selects a perspective and may supply assumptions. The resulting account can bring out a relation or obscure it. Compare the outline with the original material. Its maker may reproduce a division into episodes expressed in the story or introduce a connection the story leaves open. Trace what supports that reading. If the question concerns who first made the connection, look for evidence of the work that produced it.
 
 ### NSTD.9:3 - Forces
 

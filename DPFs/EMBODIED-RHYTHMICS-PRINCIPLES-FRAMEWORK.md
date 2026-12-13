@@ -77,7 +77,7 @@ Find this framework in the [FPF Library DPF catalogue](https://github.com/ailev/
 
 Bring a question from your own rhythmic work. The following cases offer starting points. Use the Table of Contents for a different action, difficulty or result.
 
-Describe the passage, the person who will use the result and the decision they face. A bandleader choosing tonight's take may need only the timing of the ending. A player asked to cue the same ending must also know who can see the cue in time to act. For a lesson, identify which choice the learner must make and what the score, teacher or partner may supply. You can work directly or ask an agent to analyse the passage, give its assessment in the language of your practice or help design a correction. A short demonstration can communicate a rhythmic relation that a label leaves unclear.
+What part of the passage does the next performance, explanation or decision depend on? Identify who or what will use the result and in what form. A bandleader choosing tonight's take may need only the timing of the ending. To reproduce a held note, a sequencer also needs its release time in a form it can read. A player asked to cue the ending needs to know who can see the cue in time to act. For a lesson, identify which choice the learner must make and what the score, teacher or partner may supply. You can work directly or ask an agent to analyse the passage, give its assessment in the language of your practice or help design a correction. A short demonstration can communicate a rhythmic relation that a label leaves unclear.
 
 ### RHY-DIRECT-01 — Recover a duration lost in a change of notation
 
@@ -107,16 +107,16 @@ These cases connect several Methods. Start where the work needs a contribution, 
 - **First useful result or blocker:** A finding about performance with the relevant support or without it, a representative exercise and attempt addressing the missing relation, or a prerequisite for other instruction.
 - **Working reminder:** Identify what the learner is to read, execute or choose. Supply the phrase and support the task requires. If the learner must choose an accent, a cue or a way to observe the difficulty, let them make that choice before showing your solution. Practise the relation in the whole action and identify who supplied each contribution in the observed performance.
 - **Start with:** RHY.2/.5/.6 for the task information, RHY.12 for practice and RHY.13 for the particular transfer, retention or support question.
-- **Stop or return:** A suitable earlier performance can already support the intended assignment, including one with the same responsive partner. Use technique instruction for a missing balance or instrumental skill. For a claim about transfer, recover what the learner did under the earlier conditions and what carried into the changed task. To establish a gain, compare what that person could do earlier and later with the relevant support. A claim that particular lessons produced the gain needs grounds for their contribution.
+- **Stop or return:** A suitable earlier performance can already support the intended assignment, including one with the same responsive partner. If the passage requires a technique the performer lacks, establish how they can acquire it with the support available. Obtain qualified instruction when its technical or physical demands call for it. For a claim about transfer, recover what the learner did under the earlier conditions and what carried into the changed task. To establish a gain, compare what that person could do earlier and later with the relevant support. A claim that particular lessons produced the gain needs grounds for their contribution.
 
 #### RHY-CARD-03 — Make a rhythmic practice available to its next users
 
 - **Situation:** A recording or syllable sheet survives, but another group cannot obtain the intended way of performing or varying the phrase.
 - **Question:** What must remain available for this passage, and what can the receiving group already use?
 - **First useful result or blocker:** A usable receiving arrangement, an identified missing contribution or a bounded dependence on help.
-- **Working reminder:** Preserve the needed relation. Make the way of performing it and any needed help available to the receiving group. Establish what the group performs and which support it uses. Plan continuation when the case requires it.
+- **Working reminder:** Preserve the needed relation. Make the way of performing it and any needed help available to the receiving group. For provision, check that the group can obtain the timing information, cues and help the passage requires. When the question concerns a performance, establish what the group played and what support it used. Plan continuation when the case requires it.
 - **Start with:** RHY.2/.5/.6 and FPF C.36.RP; for music and dance use MDPE.17–.19, with RHY.9–.13 for the relevant performing and learning contribution.
-- **Stop or return:** Report the local use and its support conditions. A claim about later retention or cultural continuation requires evidence at that scope. If asked to restore access, address the obstacle to obtaining or using the carrier, instruction, technique or receiving arrangement.
+- **Stop or return:** For a request to make the practice available, report what the next users can obtain and under what conditions. A claim about performance, retention or cultural continuation needs evidence of that result. If asked to restore access, address the obstacle to obtaining or using the carrier, instruction, technique or receiving arrangement.
 
 #### RHY-CARD-04 — Respond to a changing rhythmic practice
 
@@ -162,7 +162,7 @@ Use the tensions that bear on the observation, correction or other result you ne
 
 The fourteen Methods can be used separately or together. Their order in a case depends on the results the work requires. Return to an earlier question if a contribution is missing or its grounds have changed.
 
-Start with the decision before dividing up the passage. What should the recipient accept, change, explain or learn to choose? Follow the player's action out to the phrase, partner or ensemble whose result matters. Then work inward: which permitted change in a gesture, response, arrangement or source of timing could change that decision? Include those contributors and their relations. Two players may owe a joint release while each follows a separate cue from the same clock. Keep the relation between their releases even when neither follows the other. For a commission to teach someone to arrange the release, establish which design choices are theirs. They might select the sources of timing, or devise a gesture that gives both players timely access to a common click already prescribed. Let them make the entrusted choices before the worked arrangement supplies an answer. In a duet, the score may allow a backing track to supply the pulse or require one player to produce it. The performing arrangement includes the people and equipment actually involved. The playing method specifies their required actions. Two tracks in a recording may document different takes. Check which performances belong to the occasion in question before using them together.
+Start with the decision before dividing up the passage. What should the recipient accept, change, explain or learn to choose? Follow the player's action out to the phrase, partner or ensemble whose result matters. Then work inward: which permitted change in a gesture, response, arrangement or source of timing could change that decision? Include those contributors and their relations. Two players may owe a joint release while each follows a separate cue from the same clock. Keep the relation between their releases even when neither follows the other. For a commission to teach someone to arrange the release, establish which design choices are theirs. They might select the sources of timing, or devise a gesture that gives both players timely access to a common click already prescribed. Let them make the entrusted choices before the worked arrangement supplies an answer. In a duet, the score may allow a backing track to supply the pulse or require one player to produce it. The playing method specifies what the passage requires. For a proposed arrangement, identify who will perform each action and what equipment or recorded material they can use. For an actual performance, establish who acted and what they used. Two tracks in a recording may document different takes. Check which performances belong to the occasion in question before using them together.
 
 Hold the question fixed while choosing what to keep in the account. Suppose the bandleader will accept a take if the gap between the two releases is at most half a beat. A qualified report that the gap was at most a quarter of a beat settles that decision. A report saying only that it was under one beat also permits a three-quarter-beat gap. Seek a more discriminating observation if acceptance depends on it. Now suppose the next assignment is to follow a change initiated by the other player. Equal release times fit both following the same count and one responding to the other's cue. Follow the cue to the player who could use it, and the response back to the joint passage. Stop when the distinctions still open leave the required action and explanation intact. Counting more layers or using a finer time grid helps only when it recovers a distinction needed there.
 
@@ -177,7 +177,7 @@ Use RHY.12 to develop a human rhythmic capability through representative practic
 | Available result | Next use when needed | Return when the result is insufficient |
 | --- | --- | --- |
 | A localized difficulty and selected relation | Choose a correction, representation or variant through RHY.3–.8 | Return to the actual passage if the description hides a consequential change. |
-| A represented or transformed rhythm | Arrange its actions and cues through RHY.9 | Obtain the missing duration, reference, technique or feasible action. |
+| A represented or transformed rhythm | Arrange its actions and cues through RHY.9 | Recover a prescribed duration, reference or technique where needed. If the music leaves a choice open, establish who chooses and whether the partners can act on it in time. |
 | Available actions and an identified relation between them | Coordinate reference and layers through RHY.10/.11. A record of the joint passage may already establish the contribution required of a particular performer. | Reconsider the arrangement or develop the contribution the evidence shows to be missing. A solo test of mutual adjustment removes its responsive partner. |
 | A successful exercise | Use RHY.12 to restore the intended performance when needed. Use RHY.13 to assess performance under a changed condition. | Preserve the narrower success. If the full performance fails, examine which differences could explain it. |
 | A performance or reported response | Use RHY.14 to establish what was observed and what it supports for rehearsal, design, teaching or a report. | Correct an observation condition if it matters and the correction is attainable, or state what remains unknown. |
@@ -203,13 +203,13 @@ Now suppose a related rotating figure fails. The dancer has the strength to supp
 
 A group receives a syllable sheet and a recording. The sheet indicates an attack at the start of a two-second cycle and the next attack at the start of the following cycle. The recording establishes that this realization sustains the sound in the first second and rests during the second. Using RHY.2, RHY.5 and RHY.6, retain that duration and rest in a demonstration or explicit representation available to the group. A gesture marking each beat supplies the reference. The recording, demonstration or duration-bearing representation can supply the release time.
 
-To learn the phrase in this case, the group needs the recording and someone who can demonstrate its convention. Use C.36.RP to make both contributions obtainable. With MDPE.17 arrange the group’s opportunity to perform. Use RHY.9 and RHY.10 to allocate the voice and shared reference, and RHY.12 to practise sustain and release.
+Suppose this group can hear the release on the recording but needs someone to show it how to coordinate the release with the gesture. Arrange that demonstration using C.36.RP. A group that can already read and perform the duration-bearing score can practise directly from it. With MDPE.17 arrange the opportunity to perform. Use RHY.9 and RHY.10 to allocate voice and shared reference, and RHY.12 to practise sustain and release.
 
 Suppose the group then reproduces and deliberately varies the phrase without the demonstrator. That establishes receiving performance with the other conditions in place. Use RHY.13 for a question about later retention when evidence across the interval is required. For the source question in MDPE.18, the recording establishes this particular realization. Establish a claimed origin or lineage from historical evidence.
 
 That joint performance can qualify the group for the named rehearsal. If one member is later to lead the variations, identify who chose them and what the other members contributed. A record of the same performance may establish that choice when it was still open and its author can be identified.
 
-If the practice is to continue, use MDPE.19 to check whether later users can still obtain the recording, instruction and a suitable occasion to practise. A capable demonstrator who agrees and is available can replace the earlier provider. Reassess the affected use if this provision changes. Evidence of one group’s success leaves population-wide continuation open.
+If the practice is to continue, use MDPE.19 to check what the later users will need and can obtain. An intelligible score or a recording they can interpret may preserve the phrase. For a promised performance, establish that the players can use what reaches them on the occasion. Arrange instruction or rehearsal if they need it to prepare or if it was separately promised. A capable demonstrator who agrees and is available can replace the earlier provider. Reassess the affected use if this provision changes. Evidence of one group’s success leaves population-wide continuation open.
 
 ### RHY.Reference:5.3 - More appearances do not yet explain a practice's future
 
@@ -291,7 +291,7 @@ Use the following contributions when the rhythmic task requires them.
 | [Notational Engineering (NOT)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/NOTATIONAL-ENGINEERING-DPF.md) | NOT.1/.3/.5/.6/.8 supply general selection, interpretation, translation and complementary representations; RHY.5/.6 apply the needed contributions to rhythmic work. |
 | [Mathematical Thinking (MATH)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-PRACTICE-DPF.md) | When a formal comparison is needed, MATH.2 constructs equivalence classes that preserve the operations used by RHY.5; MATH.18 establishes which consequences transfer through an interpretation used by RHY.6. |
 | [Human Capability Development (HCD)](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | HCD.6/.9/.10 supply representative task, feedback and practice construction; HCD.12/.13 supply human capability probes. RHY.12/.13 retain the rhythmic task and its limits. |
-| [Music and Dance Practice Engineering (MDPE)](https://github.com/ailev/FPF/blob/main/DPFs/MUSIC-AND-DANCE-PRACTICE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | MDPE.3 supplies whole performing configuration, MDPE.12 broader evidence use, and MDPE.17–.20 receiving, source, continuation and forecast methods for the two cultural routes. |
+| [Music and Dance Practice Engineering (MDPE)](https://github.com/ailev/FPF/blob/main/DPFs/MUSIC-AND-DANCE-PRACTICE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Use MDPE.3 to choose or assess a performing configuration. A plan can specify required performers, instruments and conditions. Check availability when committing to perform, and use evidence of the occasion to establish who and what actually took part. MDPE.12 guides broader evidence use, and MDPE.17–.20 give receiving, source, continuation and forecast methods for the two cultural routes. |
 
 Use the Readme for practical entries, this Reference for their connections and each Method for instructions, examples and source qualifications. Obtain instrumental or dance technique, curriculum design, population-research methods or specialist sensing from the relevant practice when the requested result needs them.
 
@@ -554,7 +554,7 @@ A later comparison, representation or rehearsal can use a smaller account that p
 
 Choose which relation matters to the question and then how to encode it. A tool’s data format can otherwise hide a relation the activity needs. Revisit the selection if representation reveals an ambiguity or a better observation changes which units can be distinguished.
 
-A phrase, a continuous action and a local articulation can constrain one another. Where their interaction matters, preserve those relations across the different durations or levels of the activity.
+A phrase, a continuous action and a local articulation can constrain one another. A tap may fall within a phrase while the dancer’s weight is still shifting. If the response is to the transfer of weight, could the partner feel it in time to respond by the intended beat of the phrase? Compare when the transfer became perceptible with that beat and the time the response takes. Use the timing of the tap when the cue is its sound.
 
 ### RHY.2:11 - SoTA-Echoing
 
@@ -636,9 +636,9 @@ Report which combinations the evidence supports under the stated conditions, the
 
 For performance or practice, say what must continue, what may vary and what would indicate failure. For example, “Keep the underlying sound through the accent and leave the next sweep available.”
 
-Qualify a successful trial to the conditions in which the passage was performed. When one technique is missing, practise it and restore it in the whole activity. If both actions are already available separately and interfere only in combination, practise their overlap directly. For a proposed arrangement, establish whether its means meet the joint demand. For a claim about an actual passage, use evidence of how its required contributions worked together.
+Qualify a successful trial to the conditions in which the passage was performed. When a player needs a technique, practise it and restore it in the whole activity. If two actions work separately and interfere in combination, locate the source of interference before choosing a remedy. Practice can develop the player's coordination. An actuator limit or a conflict over a shared resource can require a change of control, equipment or allocation. For a proposed arrangement, establish whether its means meet the joint demand. For a claim about an actual passage, use evidence of how its required contributions worked together.
 
-When the performance additionally requires a regular pulse with a changing choice of accents, use RHY.11:4.4.1 to construct that coordination. Retaining contact alone leaves the pulse period and accent placement unsettled. RHY.12:4.2.1 derives practice from the required joint action; it is useful when the performer cannot yet realize that action with the available technique.
+When the performance additionally requires a regular pulse with a changing choice of accents, use RHY.11:4.4.1 to construct that coordination. Retaining contact alone leaves the pulse period and accent placement unsettled. RHY.12:4.2.1 derives a player's practice from the joint action the passage requires.
 
 ### RHY.3:5 - Archetypal Grounding
 
@@ -712,7 +712,7 @@ An attack list costs less attention and can suffice when attacks determine the r
 
 ### RHY.3:12 - Relations
 
-RHY.2 identifies the carrier and its relevant relations. RHY.4 distinguishes the timing points used to judge the articulation. RHY.8 develops variants; RHY.9 and RHY.11 address allocation and simultaneous layers; RHY.12 develops a missing capability.
+RHY.2 identifies the carrier and its relevant relations. RHY.4 distinguishes the timing points used to judge the articulation. RHY.8 develops variants; RHY.9 and RHY.11 address allocation and simultaneous layers. Use RHY.12 when a player needs to develop the coordination.
 
 Use MDPE.3 to configure the performing whole and B.1.5.EW to examine how a present constituent action enacts the encompassing work. The performer also needs the brush, movement or actuator technique that can produce the required combination.
 
@@ -998,7 +998,7 @@ A familiar convention can make its own distinctions feel inevitable. Judge it by
 | Infer an accent from every cycle-marking gesture. | Separate reference marking from the performance's accent instruction. |
 | Treat an onset-only syllable string as a complete duration and rest instruction. | Retain the needed beat reference, continuation and silence information in that form or an available companion. |
 | Use an unmarked cyclic shape to prescribe entry phase. | Supply the origin and direction required by the entry. |
-| Present a mnemonic without the performance knowledge it presupposes. | Supply the preparation the intended reader needs or identify what is missing for them. A narrower audience can be proposed to the person who sets the brief. |
+| Present a mnemonic without the performance knowledge it presupposes. | Supply the preparation the intended reader needs or identify what is missing for them. If the material serves a narrower audience, take the proposed change to whoever has authority to revise the brief. |
 
 ### RHY.5:9 - Consequences
 
@@ -1095,6 +1095,8 @@ A richer target vocabulary cannot establish information already discarded from t
 
 Use the target to carry out the intended comparison, reading or construction, then interpret the result for the source question. For example, give a phase calculation as a position under the source cycle and direction. An established target result can be used directly when it has the required correspondence.
 
+If the players will choose from the new score, check what it lets them play together. A duet may allow either of two release counts and require both players to release on the same count. Writing both legal versions correctly leaves a question for the arranger. Do the two parts also permit one player to choose the first count and the other to choose the second? To preserve the duet's range, give them a joint choice they can make in time. For a commission to supply one playable arrangement, fixing the same count in both parts can suffice. For a question only about the latest permitted release, both parts already give the bound. The missing link matters when the answer depends on their coordination.
+
 Correct target syllables can express the intended positions. To credit the performer with the corresponding instrumental or movement technique, use evidence of that performance.
 
 For a target edit, determine whether it changes the rhythmic requirement or expresses the same requirement differently. Identify the compatible source interpretation, update affected event correspondences and check that the resulting translation gives the requested target. Preserve restrictions needed for the proposal’s identity or admissible performance. Report any conflict or missing assignment.
@@ -1122,7 +1124,7 @@ Shift A’s attacks forward by one quarter of a beat, keeping their sound classe
 
 A user can also edit ta–di to ka–mi while keeping the two occurrences and their D/T order. Under the selected convention reconstruct D at 1/4 and T at 3/4. Translating this revised source gives ka–mi. With no edit, the original D and T remain at 0 and 1/2.
 
-If the user inserts a third attack, the two-label companion leaves its sound class open. Return the three positions for a positional question. For a sound-class phrase, establish the new assignment or identify it as missing. If a companion requires the old positions to stay fixed, it conflicts with a ka–mi edit. Establish which requirement applies before changing the phrase.
+If the user inserts a third attack, the two-label companion leaves its sound class open. The three positions can answer a positional question. To reproduce a prescribed sound, recover its assignment from the source. If the assignment belongs to the musician, the musician can choose a sound that fits the phrase or leave the choice to the named performer for the agreed moment. Keep it open in the representation when that possibility is part of the music. A requirement to keep the old positions fixed conflicts with a ka–mi edit. Establish which requirement applies before changing the phrase.
 
 The construction establishes positions and labels in this family. Deciding whether the changed phrase belongs to a particular musical prototype requires its practice-specific identity conditions.
 
@@ -1369,7 +1371,7 @@ In their [meter comparison](https://doi.org/10.1038/s44271-025-00360-0) (2025), 
 
 ### RHY.7:12 - Relations
 
-RHY.2 selects the relevant rhythmic content; RHY.5–RHY.6 supply representations and needed correspondences. RHY.8 uses the comparison to construct variants; RHY.9 supplies the performing arrangement. RHY.12–RHY.13 address development and transfer; RHY.14 supplies performance and response observations.
+RHY.2 selects the relevant rhythmic content; RHY.5–RHY.6 supply representations and needed correspondences. RHY.8 uses the comparison to construct variants; RHY.9 supplies the performing arrangement. RHY.12 addresses human practice and RHY.13 examines transfer under the support available. RHY.14 supplies performance and response observations.
 
 Use A.19.CPM to compare, C.16 to interpret a measurement and C.11 when choosing among alternatives. C.29 helps qualify a mathematical model’s use in the activity. Use C.11.DUA to decide whether another comparison or observation is worth its cost.
 
@@ -1420,7 +1422,7 @@ Choose an operation from the rhythmic material and the intended change.
 | Enter at a different place in a cycle | Add a displacement to each selected occurrence and reduce positions modulo the cycle length. Move associated duration and sound labels with the occurrence when that is the intended transformation. | Entry cue, phase relative to other layers, and material crossing the cycle boundary. |
 | Expand or compress a phrase | Scale its durations or add or remove a specified part of each repeated statement. Recalculate the phrase’s total span. | Tempo, internal articulation, available action intervals and fit with adjoining material. |
 | Make a repeated ending reach a chosen point | Choose the statement and gap durations, calculate the span and work back from the endpoint. When the start moves, adjust the setup by the amount the new start requires. | The final articulation convention, the maintained reference and the available preceding material. |
-| Distribute a given number of attacks over a cycle | Choose an arrangement, possibly an evenly distributed seed. Retain the phase and articulations the use requires. | Minimum intervals, entry, accent and intended style. |
+| Distribute a given number of attacks over a cycle | Mark the required and forbidden onsets. If the interval pattern must be preserved, compare permitted rotations with these landmarks. If spacing is open, place the remaining attacks between the marked ones and check both neighbouring gaps, including across the cycle boundary. Try another permitted placement if an earlier choice leaves too little room. | Minimum intervals, entry, accent and intended style. |
 | Change the articulation of a continuous contribution | Reposition or reshape its marked changes while retaining the required trajectory, support or sounding contribution. | Continuity, available movement or control rates, usable timing and the state needed for continuation. |
 | Build a larger passage from familiar parts | Concatenate, overlap or alternate parts under explicit timing and allocation relations. | Boundary transitions, simultaneous demands and the whole passage's intended development. |
 
@@ -1432,7 +1434,7 @@ For three equal statements, let `s` be the duration of each statement and `g` th
 
 Apply the construction and examine the retained relations. Include the last-to-next-first transition when the cyclic result depends on closure. For a phrase joined to adjoining material, check its entry and exit. If an enlarged ending starts earlier, establish whether preceding material can be shortened or moved within the intended passage.
 
-If a transformation depends on information the representation omits, use an available source or obtain the missing contribution. An onset-only syllable string may leave sustain or silence unresolved. If that distinction cannot be recovered, report the affected limit. The onsets can still be transformed for a positional question. Use RHY.5–RHY.6 for the representation or correspondence.
+An onset-only syllable string can leave sustain or silence open. When the transformation must preserve a prescribed duration, recover it from a suitable source or report the limit on that use. When the player is to devise a duration, identify the conditions it must meet and let the player choose. A choice entrusted to a partner during performance must remain available to that partner, with enough information for the other player to respond in time. For a positional question the onsets alone may suffice. RHY.5–RHY.6 develops the selection and translation of representations.
 
 When transformations are combined, calculate their joint effect in the specified order. Displacing a phrase before changing its duration may give different boundaries from making those changes in the opposite order. Explain the chosen order through the resulting positions, durations and retained contributions.
 
@@ -1442,7 +1444,7 @@ Check the proposed allocation against the relevant limits at the intended tempo.
 
 Identify any conflict with a known constraint. An assessment can end with that finding. If the task is to choose a usable variant, rule out the conflicting one for that use. If a replacement is requested, construct or adapt one. One established fit can answer a request for a usable variant. When the commission calls for a comparison, or the choice depends on how remaining candidates differ, use RHY.7 and the applicable preferences and constraints in C.11. Seek a further observation when it could improve the result enough to justify the work.
 
-For a needed trial, use a manageable passage, familiar techniques and conditions that expose the question. Use RHY.3 for articulation with its carrier, RHY.9 for the arrangement and RHY.10–RHY.11 for the shared reference or simultaneous layers. If a technique or capability is unavailable, identify the limit. Where development is wanted, use appropriate instruction and practice. Increasing force or speed cannot supply the missing coordination.
+For a needed trial, use a manageable passage, familiar techniques and conditions that expose the question. Use RHY.3 for articulation with its carrier, RHY.9 for the arrangement and RHY.10–RHY.11 for the shared reference or simultaneous layers. Locate the constraint in the proposed performance. A musician can practise a coordination that is within reach. If a mechanism cannot recover between attacks at the required tempo, use that limit to revise the variant, allocate the attacks differently or change the mechanism, as the brief permits.
 
 #### RHY.8:4.5 - Return a variant that someone can enact and assess
 
@@ -1463,6 +1465,8 @@ Displacing the whole pattern by one unit gives 1, 4 and 7. The cyclic gaps remai
 Positions 0, 2 and 5 give cyclic gaps of 2, 3 and 3, including the gap from 5 to the next 0. This option meets the entrance, count and minimum-spacing requirements. Positions 0, 1 and 6 retain the entrance and count but violate the spacing requirement between 0 and 1.
 
 Offer 0, 2, 5 as a variant, with its sound labels, reference and performing assignment. The calculation establishes the three positional requirements. A claim about actual performance requires evidence of its realization.
+
+Suppose the music also fixes an attack at 4. From 0 to 4 and from 4 to the next 0 there are two spans of four units each. Place the third attack halfway through either span, at 2 or 6, to leave two units on both sides of it. Both versions meet the stipulated constraints. If the composer also requires the original cyclic gaps 3, 3, 2 in that order, none of its rotations fits both landmarks: no two attacks in that pattern are four units apart. The performer can take that conflict back to the composer.
 
 #### RHY.8:5.2 - Enlarge an ending without moving its endpoint
 
@@ -1496,7 +1500,7 @@ When borrowing a construction, identify the source and the new application. A cl
 - The construction specifies what happens to timing, duration, articulation and performing allocation where each matters.
 - The calculation includes cyclic closure or phrase entry and exit where the result depends on them.
 - For a changed ending, the account states the endpoint convention and establishes how the setup fits it or where a conflict remains.
-- The account uses an adequate source for sustain, silence or reference information required by the transformation, or identifies the resulting limit.
+- For sustain, silence or reference information the transformation requires, the account recovers what is prescribed, states what its author selected and keeps a performer's live choice available where the commission calls for it. Identify the limits of a transformation that lacks a required basis.
 - Supplied constraints and jointly required capabilities are respected or returned as unresolved.
 - If a reproducible variant is requested, the recipient can reproduce it under the stated conventions. For an assessment, the recipient can recover its supported use or the constraint that defeats it. They can distinguish a calculation from an observed performance.
 
@@ -1507,7 +1511,7 @@ When borrowing a construction, identify the source and the new application. A cl
 | Rotate a pattern and lose a required entrance. | Preserve the receiving reference or choose a phase-compatible variant. |
 | Enlarge every repeated statement but keep the former setup. | Recompute the total and move the start or alter the adjoining material. |
 | Treat a mōrā gap as necessarily silent. | Recover its actual phrase content and duration from the selected construction. |
-| Change attacks from a bare syllable string while assuming missing duration. | Recover duration when it changes the transformation; preserve the uncertainty otherwise. |
+| Assume a duration absent from an onset-only string. | Recover a prescribed duration when it changes the answer. For a new phrase, establish who chooses, within which bounds and at what moment. Preserve any choice entrusted to the performer. |
 | Infer reliable performance from a calculated variant. | Report the constraints the calculation establishes. To establish joint performance, use suitable evidence of the passage under the required conditions. |
 
 ### RHY.8:9 - Consequences
@@ -1534,7 +1538,7 @@ The three cases stipulate their inputs. This method combines preserving the requ
 
 ### RHY.8:12 - Relations
 
-Use RHY.2 to identify relevant changes and relations, RHY.5–RHY.6 for representation and translation, and RHY.7 to compare alternatives. Use RHY.3 to check whether the articulation can coexist with the continuing carrier, RHY.9–RHY.11 for configuration and coordination, RHY.12 when capability needs development, RHY.13 for transfer or retention, and RHY.14 for a needed observation of performance or response.
+Use RHY.2 to identify relevant changes and relations, RHY.5–RHY.6 for representation and translation, and RHY.7 to compare alternatives. Use RHY.3 to check whether the articulation can coexist with the continuing carrier, RHY.9–RHY.11 for configuration and coordination, RHY.12 for practice by a human performer, RHY.13 for transfer or retention, and RHY.14 for a needed observation of performance or response.
 
 Construct performance variants through RHY.8. For a claim of novelty or diversity among them, C.17 helps identify the comparison and its grounds. Use C.18 when the work needs a record of what was generated, a reason to retain a variant for exploration or a front under stated criteria. Use C.11 when choosing among alternatives and C.11.DUA to assess further inquiry. Mathematical methods supply possible transformations. C.29 qualifies their application to the performance. If the variant is a specification, use E.10.D2 for its checkable claims.
 
@@ -1574,7 +1578,7 @@ Producing an event and giving another performer time to prepare can take differe
 
 Choose the portion that contains the cue and the result the receiver needs. An ending can be enough for a release. Include preparation, later events or a longer sequence when the requested result depends on them. Identify what must continue, what is articulated, who produces each contribution and who needs its timing information. Use RHY.2 and RHY.3 for any of these relations that remain unclear.
 
-For each cue that matters, identify what its receiver needs to know. It could mark an entry, a cycle position, a change of pace, a release or an agreed place to resume. Use a shared convention when it fits. A record, explanation or demonstration can establish an existing meaning. Specify the intended meaning of a proposed new cue. When performers are to use it, communicate that meaning to them. The same head movement can mark an accent, a tempo change or preparation for an entrance. Work out what the player can still do before the cue is more precise. If every phrase still possible permits the same entry, that entry can suffice. If they require different choices, the distinguishing information must arrive before the player has to commit to the movement. RHY.6:4.3 develops the choice for several possible readings.
+For each cue that matters, identify what its receiver needs to know. It could mark an entry, a cycle position, a change of pace, a release or an agreed place to resume. Use a shared convention when it fits. A record, explanation or demonstration can establish an existing meaning. Specify the intended meaning of a proposed new cue. Give the performers the intended meaning in time to use it. If the commission is to reach agreement, establish which cue and response the participants have accepted, using RHY.10:4.3 where needed. An existing convention or a decision by an authorized leader can settle a different commission. One coincident entry can show what happened on that occasion while leaving agreement open. The same head movement can mark an accent, a tempo change or preparation for an entrance. Work out what the player can still do before the cue is more precise. If every phrase still possible permits the same entry, that entry can suffice. If they require different choices, the distinguishing information must arrive before the player has to commit to the movement. RHY.6:4.3 develops the choice for several possible readings.
 
 A solo performer may use an internal reference. A partner needs an accessible consequence of that reference to use it. An existing movement may already provide the cue. Add a signal when the receiving task needs one.
 
@@ -1584,7 +1588,7 @@ Identify who or what produces each required sound, movement and cue. When creati
 
 If the allocation causes a problem, identify the conflicting actions. For a requested repair, consider exposing an existing preparatory movement, improving the sightline, using another channel, reassigning a contribution or simplifying the articulation in conflict. Choose an arrangement that preserves the required rhythmic and stylistic relations. An extra or stronger signal helps only when the receiver can use it without losing another needed action.
 
-Use bodily or instrumental actions the performer can carry out with the support available. If a proposed allocation depends on a technique the performer lacks, identify the missing capability. Use RHY.12 when developing it is part of the task.
+Choose actions each performer or device can supply with the support available. When an allocation depends on a player learning a technique, RHY.12 helps design the practice. If it depends on a controller receiving a cue or an actuator recovering between attacks, check the timing and revise the cue, device or allocation where needed. The same entry may be playable with a partner who supplies the cue and remain untested without that help.
 
 #### RHY.9:4.3 - Make the information usable before the dependent action
 
@@ -1681,7 +1685,7 @@ Cha’s [Takadimi reconsideration](https://doi.org/10.1177/0305735614528063) ide
 
 ### RHY.9:12 - Relations
 
-Use MDPE.3 to configure the wider performing whole, RHY.3 to construct the carrier and articulation together, and RHY.4 to distinguish a physical or recorded mark from the timing the performer can use. RHY.5–RHY.6 address representations and their correspondence. Use RHY.10 for shared reference and correction, RHY.11 for simultaneous layers and RHY.12 when a missing capability needs development. RHY.14 can supply a stronger performance or response comparison when the question warrants it.
+Use MDPE.3 to configure the wider performing whole, RHY.3 to construct the carrier and articulation together, and RHY.4 to distinguish a physical or recorded mark from the timing the performer can use. RHY.5–RHY.6 address representations and their correspondence. Use RHY.10 for shared reference and correction, RHY.11 for simultaneous layers and RHY.12 for human practice when the allocated part calls for it. RHY.14 can supply a stronger performance or response comparison when the question warrants it.
 
 ### RHY.9:End
 
@@ -1758,7 +1762,7 @@ If the passage needs a recovery plan, identify a recognizable re-entry that the 
 
 Examine the portion of the passage and the disturbance that matter to the question. Use a suitable existing observation or conduct a trial when needed. A stable entry establishes that entry. A tempo change or a relation inside a phrase requires evidence from the corresponding part of the performance.
 
-Compare the observed relationship with the intended one, including the sound, movement and partner task that must continue. When a correction restores the intended relationship and preserves those contributions, retain it. If performers understand the relation but cannot enact it together, identify the coordination to examine with RHY.11 or develop with RHY.12.
+Compare the observed relationship with the intended one, including the sound, movement and partner task that must continue. When a correction restores the intended relationship and preserves those contributions, retain it. If the ensemble cannot enact the relation, examine the coordination with RHY.11. Use RHY.12 when practice by the players can supply the missing contribution.
 
 Finish when the evidence supports the requested explanation, performance assessment or practice choice, or when you can state its limit. A local trial may suffice. Use RHY.14 for a stronger comparison and RHY.13 when the question concerns transfer or retention.
 
@@ -1845,7 +1849,7 @@ Nelson’s *Solkattu Manual* (2008), printed pp. 15–17, describes performing a
 
 ### RHY.10:12 - Relations
 
-Use RHY.4 to establish which events or received features a timing claim concerns and C.27 for general questions of timing. RHY.9 addresses cue access and RHY.11 the simultaneous parts related by the reference. Use RHY.12 to develop a missing capability, RHY.13 for support dependence or transfer, and RHY.14 when the question requires a performance or response comparison.
+Use RHY.4 to establish which events or received features a timing claim concerns and C.27 for general questions of timing. RHY.9 addresses cue access and RHY.11 the simultaneous parts related by the reference. Use RHY.12 for practice by a human performer, RHY.13 for support dependence or transfer, and RHY.14 when the question requires a performance or response comparison.
 
 ### RHY.10:End
 
@@ -1903,7 +1907,7 @@ A rhythmic layer is a course of events or movement with a role in the passage. A
 
 Follow the arrangement back to what each participant has to supply. If a backing track may give the pulse, the player can complete the assigned accent by following it. If the same player must maintain the pulse through a silent span and add the accent, the performing method requires both operations of that player. In a recording of the passage the pulse and accent could sound identical under either arrangement. Use the agreed parts to establish the duty; to establish who actually supplied the pulse, use the take, a reliable account or conditions under which only that player could have supplied it.
 
-If a performer can recall the figure and produce its parts but loses their intended relationship when combining them, locate the particular joint demand before prescribing more repetitions. Use RHY.12 when developing that capability is the task.
+If the parts work separately, identify what combining them requires of the player, the device or their coordination. A player who remembers the figure but loses its pulse can practise the joint action with RHY.12. For a controller or actuator, check the signal, timing and recovery it needs. Where the relation fails between contributors, a different cue or allocation may make the whole passage playable.
 
 #### RHY.11:4.4 - Establish the joint relation and restore complexity selectively
 
@@ -1929,7 +1933,7 @@ When accents can be chosen independently of the pulse, distinguish the recurring
 
 Distinguish executing assigned accent positions from selecting them for the phrase. A player given beat 1.75 may still choose the preparation and stroke. If the player must also decide where to place the accent, give the musical aim and constraints, leave the position open, and see which placement the player chooses and can realize while the support continues. For a recorded choice, recover what the player knew before it and what someone else had already decided.
 
-Both actions share the timing needed by the passage. Their preparation, articulation and correction can still be controlled so that an unintended change in one does not displace the other. A performer may organize a familiar combination as one movement or control its contributions more separately. The description leaves the internal timing mechanism open. Use RHY.12 if the joint coordination needs development.
+Both actions share the timing needed by the passage. Their preparation, articulation and correction can still be controlled so that an unintended change in one does not displace the other. A performer may organize a familiar combination as one movement or control its contributions more separately. The description leaves the internal timing mechanism open. A musician learning to vary the accent while sustaining the pulse can use the practice in RHY.12:4.2.1.
 
 Consider this construction for another instrument or activity when it has a continuing temporal contribution, a separately variable articulation, means to produce both and feedback that distinguishes their errors. Singing a phrase against a beat gesture is one example. An engineered machine may meet similar timing requirements with its own controller and actuators. Reusing a construction requires compatible conditions. Transferring an acquired human skill or qualifying an engineered implementation needs evidence for that claim.
 
@@ -2044,7 +2048,7 @@ Use an adequate learned combined pattern directly when the passage is fixed. Dev
 
 ### RHY.11:12 - Relations
 
-Use RHY.2 and RHY.5 for description and representation of the layers, and RHY.3 for carrying an articulation within a continuing action. RHY.9 addresses allocation and cue access. RHY.10 addresses reference and adjustment. C.32.MWA distinguishes structures that one performance can instantiate. For human performers, use RHY.12 to develop a needed capability and RHY.13 to examine transfer or dependence on support. RHY.14 addresses observations of performance and response for the intended use.
+Use RHY.2 and RHY.5 for description and representation of the layers, and RHY.3 for carrying an articulation within a continuing action. RHY.9 addresses allocation and cue access. RHY.10 addresses reference and adjustment. C.32.MWA distinguishes structures that one performance can instantiate. Use RHY.12 for practice by a human performer. RHY.13 examines transfer or dependence on support for the performer or performing arrangement in question. RHY.14 addresses observations of performance and response for the intended use.
 
 ### RHY.11:End
 
@@ -2118,7 +2122,7 @@ If the support changes at the accent, examine which movement or effort could hav
 
 Once the combination is manageable, vary the position and then the sequence when the intended use calls for it. For a prescribed offbeat, announce the target in time to prepare. For improvisation, specify the phrase, continuing support and the entry another player must be able to make. Leave the accent position with the player and observe how their choice works in the passage. Vary intensity, limb role, tempo or partner where later performance needs that change. A late command introduces a reaction task. After a repeated loss, return to the affected relation for correction.
 
-If the intended performance requires the learner to provide a reference, reduce the extra metronome or teacher count and check the intervals it used to mark. Keep the instrument, music, partner contact and other support that belongs in the target performance. For claims about a new accent sequence, another reference or later retention, use evidence under those conditions. A memorized figure and a flexible choice can look alike in one coached performance. Choose physical cues, practice time and progression for the actual learner.
+If the performer cues others from an available pulse, retain that pulse and examine the cue they supply. To establish that the learner can maintain or choose the reference without the extra count, use a performance under those conditions. Reducing the count during practice can help them learn that contribution. Keep the instrument, music, partner contact and other support that belongs in the target performance. For claims about a new accent sequence, another reference or later retention, use evidence under those conditions. A memorized figure and a flexible choice can look alike in one coached performance. Choose physical cues, practice time and progression for the actual learner.
 
 #### RHY.12:4.3 - Perform, locate one changeable action, and retry
 
@@ -2158,13 +2162,7 @@ The following teaching cases stipulate observations to illustrate practice choic
 
 #### RHY.12:5.1 - Phrase and gesture keep different groupings
 
-A learner maintains a three-beat gesture cycle and can speak “ta-ki-ta” evenly. At two syllables per beat, however, the learner restarts the phrase at each gesture and loses the three-syllable grouping.
-
-The teacher marks beats at 0, 1 and 2 and returns to the beginning at 3. The six syllables occur at 0, 0.5, 1, 1.5, 2 and 2.5. In ta–ki–ta, ta–ki–ta the phrases begin at 0 and 1.5. The gesture at 1 coincides with the last syllable of the first phrase. The next phrase starts between gestures. The syllable “ta” occurs at more than one place within a phrase.
-
-The teacher demonstrates the overlap and the learner combines the gesture cycle with the spoken sequence. In the stipulated corrected attempt the gesture period stays fixed and the phrase restarts at 1.5. Both cycles return to their beginning at 3. The teacher then asks the learner to carry this relation through the next cycle.
-
-This attempt establishes phrase and reference coordination with the demonstration and gesture available at this rate. Another tempo or unaided entry requires evidence for that use. Nelson’s solkattu exercise supplies the construction, and the stated positions show where the two groupings meet. The teacher supplied the grouping and showed its overlap with the gesture. This attempt can establish enactment of that grouping. If the learner is to choose a grouping for another passage, give its musical aim and hear the learner's choice before showing one.
+In Nelson’s solkattu exercise in RHY.11:5.2, the learner resets a three-syllable phrase at each beat gesture. The last syllable of the first group, “ta”, starts on beat 1. Halfway to beat 2, another “ta” starts the next group. The teacher demonstrates that change of place and asks the learner to keep the grouping through the following cycle. A successful repetition shows that the learner can perform the grouping with that support. When the next passage calls for the learner to choose the grouping, give its musical aim and hear the choice before demonstrating one.
 
 #### RHY.12:5.2 - The missing information was duration
 
@@ -2514,7 +2512,7 @@ Recording A contains attacks at 0.02, 0.52, 1.20, 1.52 and 2.02 seconds. Inspect
 
 All five attacks in recording B match. Their signed deviations are −0.04, 0.03, −0.02, 0.04 and −0.01 seconds, giving a mean absolute deviation of 0.028 seconds. A’s mean of 0.02 seconds covers four matched attacks. B meets the complete-sequence criterion. A misses it.
 
-Under this rule, B satisfies the five-attack requirement and A does not. If selecting a recording for that requirement, retain B. If repair of A is wanted, examine the attack observed at 1.20 seconds. A task permitting that displacement as an ornament would need matching and success conditions that reflect it.
+Select B for this five-attack passage. If repair of A is wanted, examine the attack observed at 1.20 seconds. A task permitting that displacement as an ornament would need matching and success conditions that reflect it.
 
 **An ambiguous correspondence.** Another fragment requires attacks at 0 and 0.12 seconds and allows a deviation of 0.10 seconds. The recording contains one confirmed attack at 0.06 seconds. It falls inside both windows and can satisfy only one expectation. The fragment fails the two-attack requirement. For a repeat of the whole fragment, that is sufficient. If the correction depends on which action was omitted, inspect an identifiable sound or movement in the recording. Where it gives no distinction, report the unresolved match.
 

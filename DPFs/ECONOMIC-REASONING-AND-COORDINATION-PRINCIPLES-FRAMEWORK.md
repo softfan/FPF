@@ -24,7 +24,7 @@ This framework has its own publication in the [FPF Library DPF catalogue](https:
 | ECO.Reference:2 | [Problem and forces - Locally sound contributions can fail together](#ecoreference2---problem-and-forces---locally-sound-contributions-can-fail-together) |  |
 | ECO.Reference:3 | [Solution - Connect calculation, exchange and economic arrangements](#ecoreference3---solution---connect-calculation-exchange-and-economic-arrangements) |  |
 | ECO.Reference:3.1 | [Calculation rests on economic relationships](#ecoreference31---calculation-rests-on-economic-relationships) |  |
-| ECO.Reference:3.2 | [Methods are enacted within a vertical](#ecoreference32---methods-are-enacted-within-a-vertical) |  |
+| ECO.Reference:3.2 | [What does each action contribute to the work as a whole?](#ecoreference32---what-does-each-action-contribute-to-the-work-as-a-whole) |  |
 | ECO.Reference:4 | [Archetypal grounding - From a proposed service to a viable arrangement](#ecoreference4---archetypal-grounding---from-a-proposed-service-to-a-viable-arrangement) |  |
 | ECO.Reference:5 | [Consequences and limits](#ecoreference5---consequences-and-limits) |  |
 | ECO.Reference:6 | [Common failures and useful returns](#ecoreference6---common-failures-and-useful-returns) |  |
@@ -53,7 +53,7 @@ This framework has its own publication in the [FPF Library DPF catalogue](https:
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [ECO.7 - Coordinate Use and Renewal of a Shared Resource](#eco7---coordinate-use-and-renewal-of-a-shared-resource) | Stable | shared resource; renewal; access; collective rules. Can separate uses and contributions preserve the resource? | Physical and operating resource account; ECO.8 or ECO.9 when wider coordination or a change of rule is needed. |
-| 2 | [ECO.8 - Join Direct Cooperation with a Wider Economic Order](#eco8---join-direct-cooperation-with-a-wider-economic-order) | Stable | direct cooperation; extended order; Method vertical. Which coordination mechanism fits each relation? | The actual cooperation and exchange relations; ECO.7 for a shared constraint. |
+| 2 | [ECO.8 - Join Direct Cooperation with a Wider Economic Order](#eco8---join-direct-cooperation-with-a-wider-economic-order) | Stable | direct cooperation; extended order; contribution to the whole. Which coordination mechanism fits each relation? | The actual cooperation and exchange relations; ECO.7 for a shared constraint. |
 | 3 | [ECO.9 - Decide Whether and How to Change Economic Rules through Their Working Practices](#eco9---decide-whether-and-how-to-change-economic-rules-through-their-working-practices) | Stable | institutional change; cultural evolution; capability. Should this rule be retained or changed, and what working contribution is needed? | Current practice and a question about retaining or changing it; C.36 cultural continuation; HCD/MDPE capability. |
 
 ## Part IV - Efficiency and demand
@@ -168,9 +168,11 @@ Begin with the choice that someone will make. Follow each alternative to the hol
 
 Hayek explains why a participant can adjust to a price change while the cause of the price change is still open. Use ECO.2 to examine the local response. Use ECO.3 to develop a new exchange if the available alternatives do not meet the parties’ plans.
 
-### ECO.Reference:3.2 - Methods are enacted within a vertical
+### ECO.Reference:3.2 - What does each action contribute to the work as a whole?
 
-A service developer checking a supplier’s delivery condition can be comparing supply routes and constructing a feasible service arrangement through the same action. The larger service requirement determines which delivery condition matters. The ability to establish that condition limits what the larger development effort can conclude.
+When choosing how to coordinate work, ask which actions make up the work, which use a result supplied by others and which depend on an agreement. The same action can contribute to several decisions. Identify what each decision depends on before assigning the work.
+
+For example, a service developer checking a supplier’s delivery condition can be comparing supply routes and constructing a feasible service arrangement through the same action. The larger service requirement determines which delivery condition matters. The ability to establish that condition limits what the larger development effort can conclude.
 
 Suppose a manager can compute a financial total but cannot establish whether a number is an internal allocation credit or an obtainable price. The arithmetic is usable under the stated inputs. Before relying on the total for a supply choice, establish what the number means, obtain a qualified interpretation or change that part of the comparison. If its meaning remains open, report the limit. Learning to make the distinction is a further option if the manager needs it.
 
@@ -190,7 +192,7 @@ Use [ECO.3](#eco3---discover-an-exchange-between-different-plans) to identify wh
 
 Use [ECO.5](#eco5---choose-exchange-terms-for-private-information-and-effort) to assess whether the proposed terms make the required quality and effort worthwhile for those providing them. With [ECO.6](#eco6---arrange-adaptation-in-a-dependent-trading-relationship), compare protection for dedicated tooling and a less dependent standard process. Include an organizational alternative if it offers a credible response. Use the relevant MA, FIN, OPS and EAM results in the comparison.
 
-The standard process may serve the customer at an acceptable cost with less dependence. If it misses the required quality, assess whether the parties can undertake the dedicated arrangement on the stated terms. A demonstration can finish an order for evidence about the equipment. To recommend an offer for the whole service, follow the same proposal through the customer's conditions, the supplier's investment and the funder's release of money. A signed order for one specification and a financing offer for another can both be genuine while leaving this service unfunded. Locate the unfulfilled condition. If asked to design a way forward, change a term or contribution you are entitled to propose and check the resulting arrangement with all who must take part.
+The standard process may serve the customer at an acceptable cost with less dependence. If it misses the required quality, assess whether the parties can undertake the dedicated arrangement on the stated terms. A demonstration can finish an order for evidence about the equipment. To recommend an offer for the whole service, follow the same proposal through the customer's conditions, the supplier's investment and the funder's release of money. A signed order for one specification and a financing offer for another can both be genuine while leaving this service unfunded. Locate the unfulfilled condition. If asked to design a way forward, develop a proposal within your remit and check that the participants’ available contributions and effective terms can sustain it. Obtain their input where the proposal depends on information they hold or the design requires their participation. To put changed commitments into effect, obtain the decisions their terms require.
 
 Reusable tooling and interchangeable suppliers change the parties’ dependence. Recheck the affected conclusion and use the earlier calculations where their costs, quantities and terms still hold. Reorganization requires its own grounds.
 
@@ -268,7 +270,7 @@ Use a quotation or resource account directly when it covers the specification, t
 
 ### ECO.1:2 - Problem
 
-An optimizer can solve a model whose numbers have different economic meanings. An internal transfer price may implement an allocation policy, an old purchase price can record a past exchange, and a shadow price measures a marginal trade-off in the specified model. Substituting one for another can make an unavailable alternative look attainable.
+An optimizer can solve a model whose numbers have different economic meanings. An internal transfer price may implement an allocation policy, an old purchase price can record a past exchange, and a reported shadow price concerns the optimal value under a change to a stated constraint. Its meaning for the proposed change depends on the sensitivity conditions in ECO.1:4.2. Substituting one for another can make an unavailable alternative look attainable.
 
 State the exchange conditions and rights under which a monetary consequence follows. Physical feasibility and the effects on different participants can require separate accounts. To compare satisfaction across people, identify grounds for that comparison.
 
@@ -290,7 +292,7 @@ For an offer, establish who can obtain which supply and under what terms. A nonm
 
 For a controlled resource, identify what alternative use would be displaced. Historical acquisition cost and the current forgone result can differ. For a new arrangement, use a comparable offer when its differences can be accounted for. Otherwise give a conditional value or compare physical outcomes against the participants’ purposes. Identify whose payment changes, whose existing authority can be exercised and whether a new opportunity is available during the released interval. An internal charge recorded against one department can change its reported cost while leaving the budget it may commit unchanged.
 
-Keep model weights with the objective and constraints that define them. A shadow price can show the marginal contribution of relaxing a specified constraint. To claim someone can buy the resource at that price, establish the available offer and their right to use it.
+Keep model weights with the objective and constraints that define them. A shadow price can show the marginal contribution of relaxing a specified constraint. If the number comes from a solver, establish what its multiplier measures or bounds in the proposed direction. For a finite purchase, compare the attainable outcomes over the actual change. To claim someone can buy the resource at that price, establish the available offer and their right to use it. [Comparing a change in capacity (FPF C.11.CRC:5.3)](../FPF-Spec.md#c11crc53---operations-constraint-intervention)
 
 #### ECO.1:4.3 - Return the comparison that the grounds support
 
@@ -312,13 +314,13 @@ The 40 credits can still be used for their scheduling purpose. Use euro terms fo
 
 #### ECO.1:5.2 - A choice without a market quotation
 
-Suppose a community can repair either of two paths with the same available volunteer time but has no defensible money value for the two improvements. It can compare access needs and the repairs each path allows. That comparison can support a choice. A financial-return claim would require a basis for valuing the outcomes in money.
+For a choice based on access, use the comparison of consequences in [ECO.1:4.3](https://fpf.tools/ECO.1:4.3). If the community has two workable repairs and no agreed preference between their effects, take the access consequences to the people entitled to choose.
 
 #### ECO.1:5.3 - A useful marginal value inside a model
 
 A workshop has ten usable machine-hours and demand for up to twelve identical one-hour jobs. Each completed job contributes €30 after the other relevant variable costs; the remaining inputs and commitments permit any of these jobs. The model's best contribution rises from €300 at ten hours to €330 at eleven and €360 at twelve. A thirteenth hour adds nothing under that demand limit.
 
-Each of the next two usable hours adds €30 in this model. If a matching hour is available at €20, the added job contributes €10 after that purchase. The model does not supply an hour or an operator. Keep the conditional comparison where that answers the question. Recalculate the affected margin if demand, job mix or a required complement changes.
+Each of the next two usable hours adds €30 in this model. If the workshop can buy a matching hour for €20 and staff it, the extra job contributes €10 after the purchase. Recalculate that margin if demand, the job mix or the available inputs change.
 
 ### ECO.1:6 - Bias-Annotation
 
@@ -466,9 +468,9 @@ Learning about another participant’s plan takes work and can expose private in
 
 #### ECO.3:4.1 - Recover the relevant parts of the separate plans
 
-Start at the result one party wants to obtain. What would make another party's spare capacity or proposed service usable for that result? A new exchange might supply a missing service or improve on the timing, cost or exposure of an existing one. Identify which conditions the recipient must keep and which features of the route or terms could change. Look for an existing whole offer or for contributions that could meet the receiving conditions together. Establish what each party undertakes and how the contributions together meet the receiving conditions. Where one contribution passes to another party, check the handover, any change of responsibility and whether the recipient can use it in time. Use a missing contribution to direct the search for a participant. A complete existing offer can finish a search for one feasible exchange.
+Start at the result one party wants to obtain. What would make another party's spare capacity or proposed service usable for that result? A new exchange might supply a missing service or improve on the timing, cost or exposure of an existing one. Identify which conditions the recipient must keep and which features of the route or terms could change. Look for an existing whole offer or for contributions that could meet the receiving conditions together. Identify what the terms would require each party to contribute, which commitments are already in force and how the contributions could meet the receiving conditions together. Where one contribution passes to another party, check the handover, any change of responsibility and whether the recipient can use it in time. Use a missing contribution to direct the search for a participant. A complete existing offer can finish a search for one feasible exchange.
 
-Establish separately what the party understood, whether it agreed and which resources it can supply. Someone who understands the offer may prefer the current plan. Silence or expressed interest alone leaves commitment open.
+Establish understanding, agreement and available resources on their respective grounds when the question depends on them. A feasible offer may be ready for a party that has yet to decide whether to accept it. Someone who understands the offer may prefer the current plan. Silence or expressed interest alone leaves commitment open.
 
 #### ECO.3:4.2 - Construct the combination and terms
 
@@ -593,7 +595,7 @@ In another case, each of two sponsors authorizes the release of €500 provided 
 
 #### ECO.4:5.2 - An AI service can explain but cannot commit
 
-Suppose an AI service prepares a clear investment proposal but has no authority to reserve funds. This can satisfy a request to prepare the proposal. Funding still requires a commitment by a party authorized to make it. Improving the explanation would not itself reserve the money.
+An AI service authorized to prepare an investment proposal can complete that commission by delivering it. To reserve the funds, take the proposal to whoever can commit the money for this account.
 
 ### ECO.4:6 - Bias-Annotation
 
@@ -788,7 +790,7 @@ Identify the disturbances relevant to the promise, such as a volume change, new 
 
 Where a change is being considered, examine whether a standard interface, redeployable equipment, buffer or other source would reduce dependence. Use available fit and cost evidence. A reduction in dependence may justify a performance cost if the full comparison supports it.
 
-Where different responses are needed, work back from the adjustment to the person who can authorize and supply it. Set terms for what that person can observe in time. For a guarantee that comes due while the cause is still unknown, find a response that works across the remaining cases or an agreed way to defer the choice while protecting the service. For a stated risk limit, assess the outcomes against that limit. An asset right, staged investment, price adjustment, joint decision or exit provision can make such a response possible. Compare who bears its cost and whether it remains workable when several customers rely on the same asset. A continuing relationship can support cooperation when future opportunities matter to the parties.
+Where different responses are needed, trace the adjustment to whoever can recognize the changed condition, authorize a response and carry it out. An existing authorization may cover the response. Where several parties supply these contributions, establish what reaches each in time for the next action and when the result will be available. For a guarantee that comes due while the cause is still unknown, find a response that works across the remaining cases or an agreed way to defer the choice while protecting the service. For a stated risk limit, assess the outcomes against that limit. An asset right, staged investment, price adjustment, joint decision or exit provision can make such a response possible. Compare who bears its cost and whether it remains workable when several customers rely on the same asset. A continuing relationship can support cooperation when future opportunities matter to the parties.
 
 Consider common ownership or organizational change when decision rights, incentives or adaptation costs make it a credible alternative. Include the costs of directing the work after the change. If this alternative is chosen, use OCE and CGOV for the required organizational construction and corporate actions.
 
@@ -859,7 +861,7 @@ Use ECO.1 for a disputed calculation, ECO.4 for commitments and ECO.5 for incent
 
 ### ECO.7:1 - Problem frame
 
-Use this Method when separate uses of a shared resource or insufficient upkeep put its useful condition at risk. Identify the condition and the actions that affect it. Assess the existing rules or, if a change is needed, develop workable arrangements for use, renewal and adaptation with those who can make them effective.
+Use this Method when separate uses of a shared resource or insufficient upkeep put its useful condition at risk. Identify the condition and the actions that affect it. Assess the existing rules or, if a change is needed, develop a workable arrangement for use, renewal and adaptation from the rights, resources and contributions available. Involve the participants whose contribution the design requires. For a proposal, identify whose agreement would put it into effect. Obtain that agreement when adoption is part of the work.
 
 For routine allocation of a machine under adequate rules, use the applicable OPS Method. Use ECO.7 when different claims, contributions or effects on the shared resource require examination.
 
@@ -897,7 +899,7 @@ Identify which withdrawals can all occur within the period, including sequential
 
 Test the promise the rule actually makes. A right to ask for 50 can coexist with a rule that guarantees less to that holder while protecting a common reserve. A permitted combination that breaches the promised minimum or coverage refutes that guarantee for the proposed rule. To exclude every rule, show why each authorized rule, acting on the information available at each choice, would breach that same promise in some permitted conditions. Before the requester is known, two branches of a canal could require mutually exclusive early releases even though either request could have been met with advance notice. If rights are independently exercisable, capping their joint take may require changing the agreement.
 
-For a claim about actual use, identify the event that counts for the named participant and period. A record of work received may establish how much shared service the participant used. For water, a meter, an agreed delivery record or a water balance may establish a quantity or a bound. A positive lower bound on use establishes some use. A bound on delivery alone leaves open how much is still in storage. An access right supports a claim about permitted use. A complete record of requests can establish what people asked for. Deriving physical use from it also requires a connection to what was delivered or taken. If entry, a missed upkeep payment or conflicting readings can change the service, establish who can detect the change and who can respond under the applicable rules. An earlier case or test may already show how the rule works under the conditions in question. Return the supported allocation, guarantee, observation or limit needed for this decision. Reconsider it when the inflow, delivery losses, access rights or available response change.
+For a claim about actual use, identify the event that counts for the named participant and period. A record of work received may establish how much shared service the participant used. For water, a meter, an agreed delivery record or a water balance may establish a quantity or a bound. A positive lower bound on use establishes some use. A bound on delivery alone leaves open how much is still in storage. An access right supports a claim about permitted use. A complete record of requests can establish what the participants requested. Deriving physical use from it also requires a connection to what was delivered or taken. If entry, a missed upkeep payment or conflicting readings can change the service, establish who can detect the change and who can respond under the applicable rules. An earlier case or test may already show how the rule works under the conditions in question. Return the supported allocation, guarantee, observation or limit needed for this decision. Reconsider it when the inflow, delivery losses, access rights or available response change.
 
 ### ECO.7:5 - Archetypal Grounding
 
@@ -1006,7 +1008,7 @@ If a volunteer is also the contractor, the two relations still differ. The perso
 
 #### ECO.8:5.2 - Local water agreements share a wider constraint
 
-Two canal groups allocate within their areas. Each local rule can be feasible while their combined withdrawals exceed the common supply. That joint limit can answer a question about present feasibility. If a workable arrangement is required, connect the allocations through the physical limit and a decision the parties can carry out.
+Two canal groups each have a local limit of 60 m³ for the morning. They draw from the same 100 m³, and water supplied to one group is unavailable to the other that morning. Can the agreements be honoured together? If each group has been promised its full allowance on request, two requests for 60 would require 120 m³. If 60 is a ceiling and a joint dispatcher can allocate the shared water, 60 and 40 satisfy both local limits. To judge the agreements, establish what delivery each group can claim and who can decide the split when both request 60.
 
 ### ECO.8:6 - Bias-Annotation
 
@@ -1066,13 +1068,13 @@ Recovering tacit know-how takes time, and delay can prolong harm. A trial may yi
 
 #### ECO.9:4.1 - Recover the practice and the pressure for change
 
-Start with the use of the rule that matters to the recipient. To establish who is entitled to apply, the effective rule and its scope may suffice. To explain what happened to an applicant, follow that person's case to the decision and its grounds. To design a change, identify which part of the present arrangements creates the difficulty, who experiences it and what access, supply, accountability or adaptation must be secured. A rule on the books, the practice people carry out and their means of supplying the service can each change separately.
+Start with the use of the rule that matters to the recipient. To establish who is entitled to apply, the effective rule and its scope may suffice. To explain what happened to an applicant, follow the application to the decision and its grounds. To design a change, identify which part of the present arrangements creates the difficulty, who experiences it and what access, supply, accountability or adaptation must be secured. A rule on the books, the practice its participants carry out and the means they use to supply the service can each change separately.
 
 Recover the useful contributions and burdens of the existing rule. Use a representative observation or a sufficiently grounded reconstruction. Obtain participants’ accounts when the question depends on their experience or information they hold. An existing record can suffice for what took place under the rule.
 
 #### ECO.9:4.2 - Construct alternatives with a viable continuation
 
-When comparing changes, include the feasible option of retaining the rule, amending it or using another arrangement. For each relevant option, identify who can act, what must be learned or supplied, and how expectations, commitments, entry and exit would change. Include people affected during the transition, including those absent from the original proposal.
+When comparing changes, include the feasible option of retaining the rule, amending it or using another arrangement. For each relevant option, identify who can act, what must be learned or supplied, and how expectations, commitments, entry and exit would change. Account for those who bear the effects of the transition, including parties left out of the original proposal.
 
 If a trial promises continuing service under uncertain demand, establish the work owed through completion. Include the number and timing of cases, ordinary operations, material exceptions and final settlement. Use qualified evidence about the procedure and the work, such as records and a knowledgeable performer’s account. For an assurance of completion, obtain a bound covering the agreed cases and exceptions. Compare obligations with available qualified capacity in each interval, including work due after enrolment closes. Use [OPS.13:4](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops134---solution) for this comparison. If the bound or capacity is inadequate, obtain more provision, agree a narrower undertaking with those affected or state which promise cannot be made.
 
@@ -1084,9 +1086,9 @@ Use C.36 to distinguish creating a variant, transmitting it, selection among var
 
 Compare attainable gains, transition burdens and costs of waiting. An established urgent failure can warrant an available protective action within the holder’s authority. If a change requires another party’s agreement, that condition still applies. A reversible trial can test an open question. Greater or irreversible exposure may require stronger grounds before commitment. Use C.11.DUA to assess whether further inquiry is worth its cost.
 
-For a proposed change or trial, identify what evidence would support continuation, adjustment or withdrawal. Use ordinary records when they supply it. After implementation, examine the practice people can perform and whether a previous contribution was lost. Return a supported finding or, if repair is needed, address the affected rule, provision or capability.
+For a proposed change or trial, identify what evidence would support continuation, adjustment or withdrawal. Use ordinary records when they supply it. After implementation, examine what the affected participants can now do and whether a previous contribution was lost. Return a supported finding or, if repair is needed, address the affected rule, provision or capability.
 
-For an access claim, distinguish the right to apply, a usable opportunity and actual uptake. If the existing service remains available at its previous capacity and an authorized, staffed channel lets a formerly excluded person obtain the service in time, that person's opportunity has widened even before a first application. To describe uptake, identify the population, period and unit the question concerns. Complete records of distinct participants can give their number. Several services received by one person can change a service count while leaving the participant count unchanged. To compare actual uptake across periods, allow for changes in eligibility and membership where they affect the comparison. For a causal claim, compare the same outcome with what would have happened under the earlier arrangement in comparable conditions. A bound on that counterfactual can establish the direction or minimum size of the effect. Include effects on people displaced or newly able to participate where the question covers them. Ten willing participants completing a trial establish ten completions. The same observation allows better or worse access for other users. A documented denial can settle one access complaint. A sufficient bound on demand and provision can justify the next trial.
+For an access claim, distinguish the right to apply, a usable opportunity and actual uptake. If the existing service remains available at its previous capacity and an authorized, staffed channel lets a formerly excluded person obtain the service in time, that person's opportunity has widened even before a first application. To describe uptake, identify the population, period and unit the question concerns. Complete records of distinct participants can give their number. Several services received by one person can change a service count while leaving the participant count unchanged. To compare actual uptake across periods, allow for changes in eligibility and membership where they affect the comparison. For a causal claim, compare the same outcome with what would have happened under the earlier arrangement in comparable conditions. A bound on that counterfactual can establish the direction or minimum size of the effect. Where the question covers displacement or newly available participation, include the effects on the parties concerned. Ten willing participants completing a trial establish ten completions. The same observation allows better or worse access for other users. A documented denial can settle one access complaint. A sufficient bound on demand and provision can justify the next trial.
 
 ### ECO.9:5 - Archetypal Grounding
 
@@ -1102,7 +1104,7 @@ If the old arrangement also favours friends and excludes newcomers in the same c
 
 #### ECO.9:5.2 - Copying a rule without its supporting capability
 
-A neighboring cash-only shop copies the credit software but lacks anyone who can interpret exceptions and maintain limits. It can continue the cash service. Credit remains unavailable unless it can obtain a capable performer, suitable simpler terms or another provider. The software copy establishes none of those contributions.
+A neighbouring cash-only shop copies the credit software. To offer the same credit terms it also needs someone who can interpret exceptions and maintain the limits. It can continue its cash service while it secures that capability or chooses terms its staff can support.
 
 ### ECO.9:6 - Bias-Annotation
 
@@ -1110,7 +1112,7 @@ A long-lived rule may no longer serve its users, and a new one may create fresh 
 
 ### ECO.9:7 - Conformance Checklist
 
-Which question about the rule has been answered? Establish an entitlement from the applicable terms and the facts on which it depends. A report on use needs evidence about the people and period covered. A claim that the rule changed an outcome needs a comparison with what would otherwise have happened. For a proposed change, can participants supply the learning, resources, authority and transition work it needs? If the proposal is a trial, do the stakes, remaining uncertainty and available capacity justify it? State the supported finding or how the parties can respond if a premise fails.
+Which question about the rule has been answered? Establish an entitlement from the applicable terms and the facts on which it depends. A report on use needs evidence about which holders used the right and during which period. A claim that the rule changed an outcome needs a comparison with what would otherwise have happened. For a proposed change, can participants supply the learning, resources, authority and transition work it needs? If the proposal is a trial, do the stakes, remaining uncertainty and available capacity justify it? State the supported finding or how the parties can respond if a premise fails.
 
 ### ECO.9:8 - Common Anti-Patterns and How to Avoid Them
 

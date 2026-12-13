@@ -22,7 +22,7 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 | [DTM.Reference:1](#dtmreference1---the-working-problem-and-field) | The working problem and field |
 | [DTM.Reference:2](#dtmreference2---how-the-language-holds-the-problem-together) | How the language holds the problem together |
 | [DTM.Reference:3](#dtmreference3---a-connected-worked-inquiry) | A connected worked inquiry |
-| [DTM.Reference:4](#dtmreference4---protection-and-the-simultaneous-method-vertical) | Protection and the simultaneous method vertical |
+| [DTM.Reference:4](#dtmreference4---which-operations-belong-to-the-work-being-protected) | Which operations belong to the work being protected? |
 | [DTM.Reference:5](#dtmreference5---what-counts-as-a-useful-result) | What counts as a useful result |
 | [DTM.Reference:6](#dtmreference6---rationale-synthesis-and-alternatives) | Rationale, synthesis and alternatives |
 | [DTM.Reference:7](#dtmreference7---external-methods-and-publication-use) | External methods and publication use |
@@ -122,7 +122,7 @@ The third part distinguishes protective choices. DTM.8 locates the target of eac
 
 A useful connection carries a result, not just a PatternID. An uptake account supplies an event and its conditions; a coupling supplies how participant state changes that event; a regime analysis supplies a conditional continuation; a protection comparison supplies feasible changes and their residual consequences. Keep those conditions when one person, specialist or AI hands the result to another.
 
-Three structures can be present together without being identical: simultaneous constituent work, a network of contacts, and units of selection or reproduction. A team may execute one method vertical while its members exchange several procedures across different networks. The method vertical is not a population hierarchy, and a group in a statistical partition is not automatically a reproducing collective.
+The actions that make up a team’s work, the contacts through which its members exchange procedures and the units counted in selection or reproduction can have different boundaries. A group in a statistical partition need not be a reproducing collective.
 
 ## DTM.Reference:3 - A connected worked inquiry
 
@@ -140,7 +140,7 @@ If an admission check rejects the new format to preserve a required exchange res
 
 Return the answer to the teams’ decision. If a team seeks a positive gain over the stated horizon and one fifth of its partners have switched, the unchanged format is preferable to conversion on the stated terms. A verified adapter can reverse the recommendation if it preserves the required exchanges at the stated cost and the team can use it. If the decision concerns several teams switching together, determine which partners and costs change for each team in that arrangement. For a commission confined to explaining the threshold, the conditional comparison already supplies the result. To report adoption, establish who actually changed their work.
 
-## DTM.Reference:4 - Protection and the simultaneous method vertical
+## DTM.Reference:4 - Which operations belong to the work being protected?
 
 Which operations constitute this work, and which results or conditions does it use? Start with what the customer commissioned. For example, suppose this order requires the team to deliver a result and perform a fresh check on the procedure used in this delivery. The check, the decision it informs and the observation it needs can then be related within that work. The roles in the table describe this arrangement.
 
@@ -155,7 +155,7 @@ Change the commission while keeping the team and time fixed. A check performed f
 
 For example, a reviewer may know the difference between a valid and invalid result, yet lack a way to observe it before the delivery deadline. Increasing the number of reviews will not supply that missing operation. Alternatively, the operation may exist but consume the same scarce capacity needed for delivery. Those are different acquisition and operational questions.
 
-FPF B.1.5.EW and C.32.MWA recover the constituent relation and simultaneous support. Human capability development, AI training, technical implementation and operational methods supply their own missing contributions. Use the parts and supporting relations established for the work in question.
+FPF B.1.5.EW and C.32.MWA recover which actions constitute the work and where it needs concurrent support. Human capability development, AI training, technical implementation and operational methods supply their own missing contributions. Use the parts and supporting relations established for the work in question.
 
 The reference of protection remains explicit throughout: who is protected from whose action, which result is preserved, and who bears the response's cost. Incoming and outgoing harm are useful questions in safety/security discussions, not an exhaustive definition of those terms. An aggregate collective advantage does not automatically settle a constituent's interests.
 
@@ -191,7 +191,7 @@ Biological and epidemiological sources contribute mechanism distinctions, not cl
 | Contribution to the synthesis | Where it changes the method | Retained limit |
 | --- | --- | --- |
 | Separate coupling or replication from contribution to useful work | DTM.1; competing positions on cognitive offloading are compared there | State labels and chosen scores do not establish harm. |
-| Distinguish contact, uptake, reconstruction and cross-scale interaction | DTM.2/.3/.6 | Human learning, AI training and biological establishment need different subject laws. |
+| Distinguish contact, uptake, reconstruction and interaction between change within participants and spread among them | DTM.2/.3/.6 | Human learning, AI training and biological establishment need different subject laws. |
 | Separate counted units and causal selection | DTM.5 | Contribution counts are not automatically reproduction of collectives. |
 | Recover a shared control or support relation | DTM.7 | An architectural analogy does not prove capture or intent. |
 | Separate protection targets and include response effects | DTM.8/.9 | Lower local consequence need not mean lower transmission or lower harm elsewhere. |
@@ -207,7 +207,7 @@ These contributions remain external to DTM. The links return to the supplying pu
 
 | Supplying framework | Content relied on | Receiving use and condition |
 | --- | --- | --- |
-| [FPF Core](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) — A.6.P.RI, C.36, C.36.RP, D.3/D.4 | Reference restoration, cultural continuation and recovery, conflicts of interests and levels | Establish the participant, consequence and cultural relation before characterizing harm or recovery. |
+| [FPF Core](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) — A.6.P.RI, C.36, C.36.RP, D.3/D.4 | Reference restoration, cultural continuation and recovery, ethical claims about affected parties and responses to conflicts between those claims | Establish the participant, consequence and cultural relation before characterizing harm or recovery. |
 | FPF Core — C.30.LCA, C.32.MWA, B.1.5.EW | Layered control and simultaneous Method participation | Needed when the explanation or action depends on those relations; a contact network alone does not establish them. |
 | [Mathematical Modeling (MMP)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md) — MMP.7/.11/.16/.18/.19 | Observation model, state and law construction, distinguishing explanations, coupling and reduction, counterfactual comparison | Supplies the modeling operations. A subject-supported mechanism and the conditions of causal comparison must still be available. |
 | [Mathematical Thinking (MATH)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-PRACTICE-DPF.md) and [Computational Thinking (CMP)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/COMPUTATIONAL-THINKING-DPF.md) | Construction, analysis and computational execution of the chosen model | Use the methods needed by the actual representation; a qualitative first result need not require a simulation. |
@@ -318,9 +318,9 @@ If the supplier benefits from continued use, that fact also does not settle para
 
 #### DTM.1:5.2 - The same spread permits opposite evaluations
 
-Suppose a conditional population model gives fractions 0.30, 0.25 and 0.45 in three modes of tool use. Scores of 1, 0.5 and 0.1 for a separately specified task give a mean of 0.47. Scores of 1, 1.4 and 0.9 for another justified assessment give 1.055.
+Suppose 30%, 25% and 45% of a team use three different ways of working. The manager wants to know how the team’s output compares with the previous arrangement on two tasks. In this comparison every participant spends the same time on each task, so the population shares also give the shares of working time. For each task, take the old number of accepted results per hour as its own baseline of 1. On the first task the three modes deliver 1, 0.5 and 0.1 times that baseline. Weighting those rates by the shares of hours gives 0.47 of the old rate. On the second task, with the same shares of hours, rates of 1, 1.4 and 0.9 times its baseline give 1.055 of its old rate.
 
-The arithmetic is a constructed example, not measurements of users. Its purpose is to expose the missing premise: state fractions do not determine task performance. The practitioner must supply the task, capability criterion and evidence for the scores. A model of spread cannot supply them merely by naming one state “dependent.”
+Under these assumptions the team loses output on the first task and gains on the second. To use this comparison for the team’s actual work, the manager needs to know which task the order concerns and how many acceptable results each mode delivers per hour on that task.
 
 #### DTM.1:5.3 - A remembered movement is not the promised capability
 
@@ -368,7 +368,7 @@ Continuation and useful work answer different questions. Their separation makes 
 
 [Koonin, *The first major transition* (2026 preprint)](https://arxiv.org/abs/2608.22348) distinguishes replication autonomy from contribution to a collective in its early-life model. This supports keeping the two questions separate; it does not establish the corresponding cultural relations.
 
-The subject-level synthesis here compares enabling dependence, continuation and consequences. C.36 supplies cultural relations, A.6.P.RI the reference repair, and D.3/D.4 the treatment of conflicts across interests and levels. None alone establishes the subject-specific effects, which remain a modeling and evidence question.
+The subject-level synthesis here compares enabling dependence, continuation and consequences. C.36 supplies cultural relations, and A.6.P.RI the reference repair. D.3 helps explain which ethical claims about the affected parties are in tension. D.4 helps assess responses to that conflict. None alone establishes the subject-specific effects, which remain a modeling and evidence question.
 
 ### DTM.1:12 - Relations
 
@@ -594,7 +594,7 @@ Two common reductions erase the relation that drives the result. One treats ever
 | A participant model can be detailed | The receiving spread model may need only one output, but it must be the right output. |
 | A mean makes computation cheaper | Nonlinear uptake and unequal contact can make the mean misleading. |
 | Events unfold at different speeds | Replacing a process with its equilibrium can erase startup, delay or memory. |
-| One vertical of methods supports performance | That vertical is not the same structure as transmission between participants. |
+| Several operations make up one performance | Identify separately the contacts through which others can learn those operations. |
 
 ### DTM.3:4 - Solution
 
@@ -630,7 +630,7 @@ Build only the feedback supported by the case. For example, increasing adoption 
 
 Where the influence is one-way over the chosen horizon, state that reduction and its reason. A diagram with arrows in both directions is not a requirement to invent the second mechanism. Where both directions matter, trace the loop far enough to see which state or event the returning effect changes.
 
-C.32.MWA helps keep the structures separate: the vertical of methods enacted in one performance, resource provision, control, contacts and units of selection need not share the same boundaries.
+C.32.MWA helps keep the structures separate: the actions that make up one performance, resource provision, control, contacts and units of selection need not share the same boundaries.
 
 #### DTM.3:4.4 - Choose an aggregation that preserves the needed effect
 
@@ -712,7 +712,7 @@ A detailed internal model can also attract attention away from the only output t
 
 **Everyone transmits like the average participant.** Average the event contributions under the relevant contact weights and compare with the proposed reduction.
 
-**A vertical of methods is a contact hierarchy.** Separate the simultaneously enacted operations from the network through which another participant encounters the practice.
+**Confusing the parts of a performance with the contacts that spread a practice.** Separate the actions that formed part of the performance from the contacts through which another participant encountered the practice.
 
 **Fast equilibrium from the first moment.** Check newcomers and changed conditions before discarding internal time.
 
@@ -724,7 +724,7 @@ The model can explain why a locally successful method fails to spread, or why it
 
 ### DTM.3:10 - Rationale
 
-Cross-level modeling becomes useful when one process supplies a quantity that another process changes in return. The subject method must identify those quantities; general mathematical composition cannot choose them from a shared vocabulary alone. Explicit aggregation and time assumptions make the connection revisable.
+Connect change within a participant to spread among participants when a change in one affects the other. For example, as more learners take up a practice, they may have to share a fixed supply of teaching time. How much support each receives can in turn affect further uptake. The subject method must identify those quantities; general mathematical composition cannot choose them from a shared vocabulary alone. Explicit aggregation and time assumptions make the connection revisable.
 
 ### DTM.3:11 - SoTA-Echoing
 
@@ -963,11 +963,11 @@ C.36 supplies the cultural relations; DTM.1 identifies the variant and affected 
 
 #### DTM.5:4.2 - Recover contribution weights and within-group change
 
-For each source group, identify how much of the receiving population derives from it and how the relevant property changes along that contribution. Use the actual source relation, rather than assuming that every present member contributes equally.
+Establish the source relation at the detail the question requires. For a particular procedure, trace which groups supplied its content. For a change in a population mean, supported group counts and means, or bounds on them, can suffice even when individual continuations cannot be identified. Use the actual source relation, rather than assuming that every present member contributes equally.
 
-When multiple groups contribute to one resulting method, choose an allocation supported by the receiving question or retain unresolved source shares. A convenient attribution convention is not evidence of biological or cultural inheritance.
+A resulting procedure may use the inspection method developed by one team and the scheduling rule developed by another. Trace what came from each team. If these are the only sources and the question asks which teams supplied material, naming both completes the answer. The one procedure enters each team's count of procedures it helped produce. To obtain the number of distinct procedures across the teams, account for the overlap.
 
-Account for every receiving unit once. Mark the part attributed to the identified source groups and any external or unresolved part; shared source attribution must not count the same unit twice. If the record covers only part of the receiving population, retain that coverage in the result.
+For an additive decomposition of a total, account for every receiving unit once. Allocate a shared unit's weight according to a rule justified for that use. A convention can settle an accounting question. Actual inheritance or borrowing requires evidence of the source relation. Where shares remain unresolved, preserve the known sources and any justified bounds. Distinguish the part attributed to the identified groups, any external part and gaps in coverage.
 
 Keep differences due to reconstruction, recruitment and observation visible. For example, a transmitted procedure may omit a check during reconstruction even if no recipient deliberately selected the unchecked variant.
 
@@ -975,12 +975,14 @@ Keep differences due to reconstruction, recruitment and observation visible. For
 
 For a scalar property, let π_g be the source population's weight in group g, z_g its initial mean, w_g its contribution per source unit to the covered part of the receiving population, and Δz_g the change in the corresponding transmitted mean. Weights π_g sum to one; the mean contribution w̄ is positive. The source-attributed contributions must cover that part without omission or double counting.
 
+For a group assigned zero continuation weight in this decomposition, the weighted transmitted mean and `Δz_g` for that group are undefined. Keep its initial weight and mean in `z_old` and the covariance, with `w_g = 0`. Sum transmitted means and changes only over groups with positive contribution. A known source may receive zero weight under an accounting convention. If the weight denotes an observed count, a missing record warrants zero only when the evidence establishes absence.
+
 The covered mean and its difference from the initial mean satisfy:
 
 ~~~text
-z_cov = Σ_g π_g w_g (z_g + Δz_g) / w̄
+z_cov = Σ_{g: w_g > 0} π_g w_g (z_g + Δz_g) / w̄
 z_cov − z_old
-  = Cov_π(w,z) / w̄ + Σ_g π_g w_g Δz_g / w̄.
+  = Cov_π(w,z) / w̄ + Σ_{g: w_g > 0} π_g w_g Δz_g / w̄.
 ~~~
 
 The first term expresses the effect of different contribution weights associated with the earlier property. The second expresses changes along those contributions. If those contributions cover the whole receiving population, z_new = z_cov.
@@ -992,7 +994,7 @@ z_new = c z_cov + (1−c) z_ext
 z_new − z_old = c (z_cov − z_old) + (1−c)(z_ext − z_old).
 ~~~
 
-An unknown external composition remains unknown; it is not zero. For a binary variant share and known c, the possible new share lies between c z_cov and c z_cov + 1−c until the external composition is constrained. When no receiving unit derives from the identified sources, omit their decomposition and calculate from the other contribution. MMP and the relevant mathematical methods supply the calculation.
+An unknown external composition remains unknown; it is not zero. For a binary variant share and known c, the possible new share lies between c z_cov and c z_cov + 1−c until the external composition is constrained. If the receiving population is nonempty and entirely external to the identified groups, its mean is the external mean. If there are no receiving units at all, the count of continuations is zero. A mean property among those continuations and a change to that mean are undefined. MMP and the relevant mathematical methods supply the calculation.
 
 This identity does not tell why w or Δz has the observed value. Call them between-source and within-contribution changes until the causal interpretation is established. If the units are collectives, redefine z and w for collective continuation; do not carry over a particle count while silently changing the claim.
 
@@ -1008,9 +1010,9 @@ The response to a change must follow the mechanism. If a group's larger contribu
 
 #### DTM.5:4.5 - Return the decomposition to the work question
 
-State the units, contribution relation, covered population and any external contribution, distinct components of change, supported causes and consequential unknowns. If coverage or external composition is unresolved, return the supported range or restrict the claim to the covered part. Then ask which feasible change addresses the problematic relation.
+For a question about who supplied a practice, return the identified source relations and any material uncertainty about their coverage. For a question about aggregate change, state the counted units, source weights, population covered, components of the change and any supported explanation. If coverage or external composition is unresolved, return the supported range or restrict the claim to the covered part. If the commission includes changing the practice, ask which feasible change addresses the relation that matters.
 
-A practice favored within teams but associated with lower total contribution can persist locally. A collective's growth can also coexist with costs to its members. D.3/D.4 and the existing decision methods retain those conflicts; no arithmetic term grants moral priority to its level.
+A practice favored within teams but associated with lower total contribution can persist locally. A collective's growth can also coexist with costs to its members. Ask who bears those costs and which outcomes the participants value. If claims to the same hours for members’ own work and for sustaining the collective compete, use D.3 to explain the conflict and D.4 to compare responses. A count of contributions alone cannot decide priority.
 
 Use DTM.3/.4 to examine dynamic continuation and DTM.6 when another variant changes the contribution mechanism. Stop with the descriptive decomposition when causality remains unresolved and that description is sufficient for the receiving use.
 
@@ -1060,7 +1062,7 @@ The phrase “higher-level success” also invites a value judgement. Name what 
 
 - The earlier and receiving populations, interval and counted unit are identified.
 - Group contribution is not confused with reproduction of the group itself.
-- Source weights and changes along contributions can be reconstructed or their uncertainty is stated.
+- For a question about sources, establish the groups and the relations claimed. For an additive decomposition, justify the source weights or retain their uncertainty. The weighted within-source mean change in this decomposition is defined for groups with positive continuation weight.
 - Does the conclusion cover the receiving population and count each contribution on the agreed basis? If part is unobserved, can a bound for the whole already settle the question? Otherwise give the supported result for the covered part and identify what remains open.
 - The decomposition uses consistent units and does not serve as its own causal explanation.
 - Reconstruction and differential exposure remain alternatives where they could change the answer.
@@ -1514,9 +1516,9 @@ For reduced contact, retain what happens in already affected participants. For r
 
 When a numerical model is warranted, vary the corresponding parameters or operations rather than replacing every protective action with a common reduction factor. MMP supplies the model change and analysis. DTM.4 examines persistence or return; DTM.9 includes response formation and indirect effects.
 
-#### DTM.8:4.4 - Check implementation across the method vertical
+#### DTM.8:4.4 - Which operations belong to the current job, and which results can it reuse?
 
-Start from the work to be protected and follow how the proposed action would preserve the result. Identify which operations are part of this order, what can be obtained from earlier work, and which other obligations need the same people or means. Use C.32.MWA where several contributions must operate together.
+Start from the work to be protected and follow how the proposed action would preserve the result. Identify which operations are part of the current job, what can be obtained from earlier work, and which other obligations call on the same performers or resources. Use C.32.MWA where several contributions must operate together.
 
 For example, “exclude an unreliable procedure” requires an available way to distinguish it under relevant conditions, authority to change admission, and an alternative means to continue needed work. A hypothetical perfect distinction is a model assumption, not an implemented capability.
 
@@ -1594,7 +1596,7 @@ Protective choices become comparable without pretending that they act in the sam
 
 ### DTM.8:10 - Rationale
 
-The location of an intervention determines which relations it can change. Keeping the locations distinct prevents an improvement in one observed result from being mistaken for removal of every relevant cause. Connecting them to transmission and the method vertical makes the distinction useful beyond its biological origins.
+The location of an intervention determines which relations it can change. Keeping the locations distinct prevents an improvement in one observed result from being mistaken for removal of every relevant cause. Connecting them to transmission and the operations the protected work requires makes the distinction useful beyond its biological origins.
 
 ### DTM.8:11 - SoTA-Echoing
 
@@ -1807,7 +1809,7 @@ Compared with a fixed suppression term, an endogenous response can reveal costs,
 
 - **DTM.6** supplies the interaction relation; **DTM.7** supplies a possible diversion point.
 - **DTM.8** distinguishes action targets before their response dynamics are compared.
-- **DTM.2/.3/.4** connect change, spread and persistence; **DTM.5** distinguishes levels of continuation.
+- **DTM.2/.3/.4** connect change, spread and persistence; **DTM.5** distinguishes changes within groups, differences in their contributions and the formation of successor groups.
 - **MMP.11/.16/.18** provide state construction, discriminating evidence and justified coupling or reduction.
 - **C.30.LCA**, **C.32.MWA** and **A.6.P.RI** retain control, simultaneous method support and reference distinctions.
 

@@ -108,7 +108,7 @@ You can ask an assisting agent: “Explain this and comment on my proposal witho
 - **Start with:** [MATH.23](#math23---develop-a-conjecture-by-changing-a-construction) to develop the question; [MATH.2](#math2---treat-objects-as-the-same-while-preserving-operations-quotient) to choose compatible identification; [MATH.17](#math17---construct-mathematical-spaces-of-operations-and-operations-on-them) to work on the combining operation; [MATH.19](#math19---construct-a-proof-through-intermediate-claims) for the argument.
 - **Stop or return:** Use the proved rule within its assumptions. A new statistic, allowed transformation or arithmetic implementation can invalidate a retained-information or proof step; return to that step.
 
-If you are to design a way of combining results, try it on your own material before reading the worked connection. What does each contribution represent? Decide which results may be joined and which relations must survive when they are joined. For successive operations this can include the order and whether the output of one is an admissible input for the next. Where counting enters the question, establish what counts once. Show why the proposed combination yields the recipient’s answer over the allowed inputs. An earlier construction of your own can supply that reasoning. A calculation under a supplied rule demonstrates its application.
+When designing a way to combine results, use a construction already available for the cases it covers and identify what your task leaves to design. If you need to find out which combining rule you can devise before seeing one, make that attempt first, with the help allowed for it. What does each contribution represent? Decide which results may be joined and which relations must survive when they are joined. For successive operations this can include the order and whether the output of one is an admissible input for the next. Where counting enters the question, establish what counts once. Show why the proposed combination yields the recipient’s answer over the allowed inputs. An earlier construction of your own can supply that reasoning. A calculation under a supplied rule demonstrates its application.
 
 #### Worked connection for MP-COMBINE-RESULTS
 
@@ -240,7 +240,7 @@ The method needed an operation on sequences, not just names for two kinds of mov
 
 **Change the requested result.** Now ask whether a run visited a marked position. Suppose the log and the mark use the same coordinates: the runs start at 0, forward is positive, and the mark is at +1. Forward-then-backward visits +1; backward-then-forward does not. Both end at zero. The two histories could be identified for the former question, but their equivalence no longer preserves this new answer. Return through MATH.2 to the forgotten distinction. Retain the path and compute its successive positions; compare each with the queried location. In this unit-step example the recorded endpoints and monotone steps suffice. For a longer continuous movement from 0 to 2, the endpoints already imply a visit to +1. Use the recorded positions and known conditions of movement to answer the visit question. Recover further information only when those conditions leave the answer undetermined: a run that starts and ends at 0, for example, may or may not have reached +1 in between.
 
-**Change the working method.** The team can now revise its logging and analysis method: retain the movement information needed by the questions it asks, specify how a calculation interprets it, and return a result with that meaning. An observer can supply displacements, a mathematical contributor can define the representation and its operations, and a programmer can implement them. B.1.5.CM helps describe those proposed contributions and their relations. A.3.1.CC checks the method claims and the description used by their recipients. Each contributor must understand the conditions at the join where another uses the result.
+**Change the working method.** For a recorded run, answer the question about the visit from what the record establishes. A detector at the mark could confirm a visit even if the final displacement is unknown. A displacement of zero alone still leaves the visit open. To design a method for future runs, specify the movement information to retain, how to interpret it and the meaning of the result. Put the change into use when the team is entrusted with changing the method. An observer can supply displacements, a mathematical contributor can define the representation and its operations, and a programmer can implement them. B.1.5.CM helps describe those proposed contributions and their relations. A.3.1.CC checks the method claims and the description used by their recipients. Make the meaning and conditions available where the result is used. For a visit inferred from steps, establish that recording and calculation use compatible starting coordinates, signs, units and order of steps. For a direct detection at the mark, establish what the detector recorded and which run it concerned. A contributor asked to explain or change that connection needs the corresponding understanding.
 
 **Develop the next question.** The failure suggests a further mathematical problem: what smaller summary, if any, preserves both displacement and the requested visit information under concatenation? B.5.QD helps turn that question into a first construction or counterexample. MATH.16 can help specify what a proposed summary must let the next operation recover; the required maps and laws still need to be established. Selecting distinctions by their use, constructing operations, justifying a compression and restoring information after a changed question are the reusable moves.
 
@@ -518,11 +518,11 @@ The operations on the report select the construction. Project the two fields for
 
 #### MATH.16:5.3 - Two views of one quantity
 
-A model has candidate states A and B for two component descriptions. Each description specifies the value of a shared quantity in C. For example, the two ends of an ideal connection may be required to have equal potential.
+Let A and B be the sets of possible states of two component models. Each state supplies a value of the shared quantity through a map `u:A -> C` or `v:B -> C`. For two terminals joined by an ideal wire, these maps return terminal potentials measured from the same reference. Which pairs of component states meet the voltage condition?
 
-The product contains arbitrary state pairs. Requiring agreement selects the pullback of the two quantity maps. Its projections retain both component states, so a later calculation can still use their other quantities.
+The product `A × B` contains every pair. The pullback consists of the pairs `(a,b)` for which `u(a)=v(b)`. The projections return the complete states a and b, leaving their other quantities available to the next calculation.
 
-The physical account must justify the ideal connection and the meaning of that potential. If the connection has a relevant drop, the equality premise changes. A relation involving the drop and other quantities must be modeled before constructing its compatible states. Use the justified physical relation to construct the compatible states.
+If the connection imposes a 2 V drop from the first terminal to the second, a pair with readings 5 V and 3 V now meets the condition. Use the maps `a ↦ u(a)−2 V` and `b ↦ v(b)` to select the new pairs. A drop that varies with current calls for its own voltage–current relation.
 
 #### MATH.16:5.4 - Construct an object that can itself be applied
 
@@ -1053,6 +1053,20 @@ Use an algebraic argument for a general claim, or exhaustive checking when the s
 
 If the test fails, keep the distinguishing information in the objects or narrow the operation/question being claimed. For a finite partition, split the failing class using the exposed distinction and retest the affected operations. This is a local repair.
 
+##### MATH.2:4.3.1 - Find the coarsest classes that preserve answers after every change
+
+Use this when you want to know **what you have to remember now to keep answering correctly later**. Take a finite set of states and a finite list of named operations. Each operation is either unavailable at a state or has a unique successor there. You know the starting state, which can be any of these states. After that you learn only the names of the operations performed. At every point you need the exact answers to the questions you specified and the set of operations available next.
+
+1. Group states together exactly when they give the same answers and allow the same operations.
+2. For each available operation in each group, find which groups its successors belong to. If they fall in several groups, split the original group by the destination of that operation. States with the same destination group stay together in this split.
+3. Recheck operations leading into a group you split, including operations from the group itself. Repeat until each operation available to a group leads to just one group. Each split increases the number of groups and there are only finitely many states.
+
+**Why a group now suffices.** Its members have the same answers and available operations. Given the name of the next operation, you know the next group. Repeating this argument covers every finite continuation.
+
+**Why every split was necessary.** For states separated at the start, an answer or availability already differs. For states separated later, take the operation that sent them to different groups. Follow it by the sequence that distinguishes those successors, which an earlier split supplied. Keeping the reason for each split therefore lets you produce a sequence that exposes the loss if you merge any two distinct final groups. A procedure that remembered the same thing in both starting states would receive exactly the same operation names up to that point and have to give different answers or report different availability.
+
+Thus the number of groups is the least number of distinct memory states for this task. Preparing the groups can cost more than keeping the original states. If observations arrive with the changes, use whatever they tell you in the comparison. If the task is to select any one satisfactory action, several different answers may all work. In that case ask whether a common action works throughout a group (MMP.8:4.4). The minimality argument above relies on preserving all specified answers and availability.
+
 #### MATH.2:4.4 - Define the quotient operation and show that it is well defined
 
 When the conditions hold, form `A/~`, the set of classes, and define the inherited operation by:
@@ -1107,6 +1121,10 @@ The proposed location-only relation identifies `V0~V1`. Output comparison alone 
 Refine the relation to retain permission. The two states are now in different classes, and the inherited transition is available only on the class containing `V1`. In MATH.1's route case, this retains the permitted `q;r` of cost 6 and excludes the apparent `p;r` of cost 3.
 
 A convention that declares a class enabled whenever any representative is enabled would answer a different question: a transition is possible from some member. To execute it from the actual state, that convention still needs a suitable member or an enabling step. The present construction preserves the availability of the given operation at the represented state.
+
+**Example of a split that reaches an earlier decision.** Extend this location example with two states at the same earlier location, `U0` and `U1`. From them the only operation is `enter`, taking `U0` to `V0` and `U1` to `V1`. At V the only possible operation is `r` from `V1` to T. No operation is available at T. We want the location and the operations available now and after each move.
+
+At U both answers agree. At V availability separates the states immediately. Working back through `enter` splits U as well. Forgetting which U state we started in would lose the answer to “Can I use `r`?” just one move later. In general the operation that exposes a loss may be several moves away. Each split tells you how to carry that reason back one move.
 
 #### MATH.2:5.3 - Identifying words changes the question they answer
 
@@ -1179,6 +1197,8 @@ Test the proposed identification. Broader search for an optimal quotient, automa
 The serious alternative is an equivalence relation chosen only by a shared property. It costs less to state, but the absolute-value example cannot support the required addition. The compatibility argument adds work where the quotient operation is claimed and resolves that ambiguity.
 
 **Adapt** the construction to the partial-operation use by preserving domain membership as well as output classes. The alternative existential convention permits an operation when some class member permits it. That is useful for a possible-transition question but loses availability at the represented state. The permission case selects the stronger convention and places its added condition in :4.3. The cited total-algebra passage does not supply this partial-operation convention.
+
+For §4.3.1 **adapt** Moore's partition refinement as presented by [Berstel, Boasson, Carton and Fagnot, §4](https://arxiv.org/pdf/1010.5318#page=6). Start from the required answers and the availability of each partial operation. Carry the reason for each split back to an earlier choice. Compare [Sakcak et al., Definition 5](https://lavalle.pl/papers/SakTimWeiLav23.pdf#page=10) on minimal sufficient refinement for transitions. The exact memory claim here uses deterministic transitions and no further observations beyond the operation names. A different observation or a choice among acceptable actions reopens it.
 
 **Adopt** the composition consequences of imposed path equations from Fong and Spivak's [*Seven Sketches in Compositionality*](https://arxiv.org/pdf/1803.05316), §3.2.2, pp.84-85, in :5.3. Reopen the choice if the receiving question accepts a weaker bound or set of possibilities at lower cost, or a new operation distinguishes members of an existing class.
 
@@ -1951,7 +1971,7 @@ Write enough of the completed argument for another prepared reader to recover th
 
 #### MATH.19:4.6 - Return the result to its use
 
-A completed proof supplies its conclusion under the stated assumptions. Use that result in the next mathematical construction, model argument or algorithmic design. When a changed premise invalidates a lemma, reopen its dependent steps and retain arguments that still apply. When the commission is to construct the argument, distinguish the lemmas or intermediate claims you selected from those given in the problem. A supplied proof can settle whether a theorem holds. Explaining why its particular premises suffice, or finding a proof under changed assumptions, calls for the corresponding inferences.
+A completed proof supplies its conclusion under the stated assumptions. Use that result in the next mathematical construction, model argument or algorithmic design. When a changed premise invalidates a lemma, reopen its dependent steps and retain arguments that still apply. When the work of constructing the proof is at issue, distinguish a lemma supplied in the problem, a step proposed by a collaborator or by proof search, and the inference the contributor selected, developed or checked. Use the evidence of that work to attribute the decisive step. A supplied proof can settle whether a theorem holds. Explaining why its particular premises suffice, or finding a proof under changed assumptions, calls for the corresponding inferences.
 
 An incomplete proof plan can still locate useful work: name the remaining lemma, its available premises, and the step it would close. These details can be passed to whoever continues the proof. If a counterexample defeats the claim, return it and the failed premise or implication.
 
@@ -2027,7 +2047,7 @@ The proof establishes equality of the two list results. A claim that one impleme
 
 ### MATH.19:6 - Bias-Annotation
 
-A short final proof can hide the search that found its auxiliary claim. When helping another reader construct a proof, expose the expression or missing premise that motivated the lemma, as in :5.2.
+A short final proof can hide the search that found its auxiliary claim. To explain how the proof was found, show which expression or missing premise suggested the lemma, as in :5.2. If the reader is learning to find that connection, let them compare what they have with what the next step needs. Supplying the lemma can still leave its proof or application to the reader.
 
 Successful instances can guide that search. The universal conclusion still needs an argument covering its admitted objects; the noncommuting maps in :5.2 show why one successful calculation could miss the decisive premise.
 
@@ -4459,8 +4479,6 @@ A different change works: over the rational numbers, define `inv(0)=0` and `inv(
 
 For a use involving the equation `x*y=x*z`, cancellation still requires `x!=0`. At `x=0`, all rational y,z satisfy the equation. A calculation using total reciprocal notation must retain that condition or inspect the zero case.
 
-The total reciprocal is consistent with rational arithmetic. Its inverse law still applies only at nonzero inputs.
-
 ### MATH.22:6 - Bias-Annotation
 
 Familiar structures can make their extra laws feel unavoidable. The permutation and partial-order cases expose assumptions that integers with addition or a single numerical scale can conceal.
@@ -4630,7 +4648,7 @@ Retain the result that survived. Changing the theorem should not erase a valid c
 
 Compare the few continuations whose answers would change further work. A useful result can supply a missing lemma, a reusable combining operation, an explanation of failure, or a method that makes another class of questions approachable. Immediate engineering application is one possible use; developing a new mathematical operation can also enable later inquiry whose destination is not yet known.
 
-Choose a first attempt that the available contributors can perform. For a broad characterization, this might be one direction of the theorem. For an extremal problem, it might be one explicit improved construction or a bound. For a limit question, it might be the estimate needed to justify one passage to the limit.
+If a proposal is due, specify a first attempt that the available contributors can perform. If the inquiry is to begin now, carry out a first mathematical operation and retain its result. For a broad characterization, this might be one direction of the theorem. For an extremal problem, it might be one explicit improved construction or a bound. For a limit question, it might be the estimate needed to justify one passage to the limit.
 
 Return what the mathematical inquiry asked for. A conjecture under development needs its basis and a worthwhile next operation. A verified counterexample can finish a request to decide whether a stated claim holds. An attainable new conjecture about a restricted class can then be worth proposing in its own right. If a characterization is due, identify the implication the counterexample settles and the part still to be established.
 
@@ -4682,7 +4700,7 @@ For means alone, take u=[0], u'=[0,0], and v=v'=[6]. The input summaries match, 
 
 Now ask whether median and count suffice. Take u=[0,1,100] and u'=[-100,1,2]. Each has count 3 and median 1. Append the same list [50,50]. The resulting five-element medians are respectively 50 and 2. This new conjecture is refuted by the same method.
 
-The next useful problem concerns what more to retain. Sorted full lists are sufficient and can be merged, while a use requiring less storage can ask for a restricted input class or an approximate median with a stated error. The mathematical obstruction now informs a computational and modeling choice.
+The next useful problem concerns what more to retain. Sorted full lists are sufficient and can be merged, while a use requiring less storage can ask for a restricted input class or an approximate median with a stated error. To begin the restricted-class inquiry, take lists whose entries can only be 0, 1 or 2 and whose combined length is odd. Keep the count of each value. Adding the two lists’ counts gives the counts for their concatenation. The first value whose cumulative count reaches the middle rank is its median. This answers the restricted question and gives a concrete alternative to retaining both full lists.
 
 #### MATH.23:5.3 - A failed limit argument reveals a stronger condition
 
@@ -4715,7 +4733,7 @@ For the conjecture being developed:
 - A counterexample is classified at the claim, lemma or implementation it defeats.
 - A changed hypothesis, construction or conclusion has an explicit consequence for the requested mathematics. A result about a subclass can settle the earlier question when the inference carries back to that question.
 - The grounds have the reach the claim requires. A single admissible counterexample refutes a universal statement. A proof for the full class, including an exhaustive finite argument where applicable, can establish it.
-- If further work is selected, its first attainable operation and the earlier construction it needs are recoverable. A supported answer can finish the question already posed.
+- For a proposed continuation, state the first attainable operation and the earlier construction it needs. To report that mathematical work on it has begun, give the case checked, bound derived, construction made or other result of the first operation. A supported answer can finish the question already posed.
 
 ### MATH.23:8 - Common Anti-Patterns and How to Avoid Them
 
