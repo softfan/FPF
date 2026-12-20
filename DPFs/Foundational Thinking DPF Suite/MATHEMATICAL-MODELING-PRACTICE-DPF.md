@@ -12,7 +12,7 @@
 
 Begin with the question your model must answer. Use the Table of Contents to find a relevant pattern, then open its Problem frame, Solution, worked cases and checklist. Readme shows how results connect the methods; Architectural Reference explains their rationale and limits.
 
-The code **MMP** names this DPF. Its numbers are stable pattern addresses; § shows position in this edition. References beginning MATH name patterns in [Mathematical Thinking (MATH)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-PRACTICE-DPF.md). References such as C.29 name patterns in [FPF](https://github.com/ailev/FPF/blob/main/FPF-Spec.md). Core also supplies the Method-development constructions cited by their PatternIDs, including C.39.RQ for requirements, C.32.MWA.PP for performance and provision, and B.1.5.CM for a Method whole. Open the cited publication when that contribution is needed. When using another version, revisit a conclusion if its cited operation or condition has changed.
+The code **MMP** names this DPF. Its numbers are stable pattern addresses; § shows position in this edition. References beginning MATH name patterns in [Mathematical Thinking (MATH)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-PRACTICE-DPF.md). References such as C.29 name patterns in [FPF](https://github.com/ailev/FPF/blob/main/FPF-Spec.md). Core also supplies the Method-development constructions cited by their PatternIDs, including C.39.RQ for criteria, C.32.MWA.PP for performance and provision, and B.1.5.CM for a Method whole. Open the cited publication when that contribution is needed. When using another version, revisit a conclusion if its cited operation or condition has changed.
 
 To cite this edition: Anatoly Levenchuk, *Mathematical Modeling DPF*, [FPF Library repository](https://github.com/ailev/FPF). Include the version date shown above.
 
@@ -79,7 +79,7 @@ To cite this edition: Anatoly Levenchuk, *Mathematical Modeling DPF*, [FPF Libra
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [MMP.21 - Compare Interacting Operations through Mathematical Models](#mmp21---compare-interacting-operations-through-mathematical-models) | Stable | order; interaction; shared capacity; retained observation; composition; schedule; counterexample. Which arrangement preserves the receiving result, and what do its joint constraints permit? | MMP.10 for formulation; MMP.18 for exchanges; MATH.17 and MATH.18 for operations and preservation; C.32.MWA.PP for the practical comparison. |
-| 2 | [MMP.22 - Construct a Way of Working through Mathematical Transformation](#mmp22---construct-a-way-of-working-through-mathematical-transformation) | Stable | mathematical redesign; factorization; reordering; shared preparation; dependence; reusable rule. Which changed operations can realize the derived mathematical gain under the requirements of the work? | MATH.17 and MATH.18 for transformation; MMP.21 for comparison; C.39.RQ and C.32.MWA.PP for requirements and practical arrangements; A.3.1.MV for a Method variant. |
+| 2 | [MMP.22 - Construct a Way of Working through Mathematical Transformation](#mmp22---construct-a-way-of-working-through-mathematical-transformation) | Stable | mathematical redesign; factorization; reordering; shared preparation; dependence; reusable rule. Which changed operations can realize the derived mathematical gain in the circumstances of this work? | MATH.17 and MATH.18 for transformation; MMP.21 for comparison; C.39.RQ and C.32.MWA.PP for criteria and practical arrangements; A.3.1.MV for a Method variant. |
 
 # Mathematical Modeling - Readme
 
@@ -2571,6 +2571,8 @@ A complete identification algorithm can also return an obstruction; check its cl
 
 When a point is not identified, use the assumptions to bound the requested quantity. Optimize it over compatible models, or derive an inequality valid for all of them. One compatible example establishes possibility; it does not establish a bound. If a bound is claimed sharp, show that compatible models attain or approach its endpoints. A bound that already settles the receiving question needs no complete reconstruction of unknown mechanisms.
 
+**What did the two models disagree about?** With two different effects in hand, complete the sentence “If I knew the effect, I could now decide whether …”. Ask that question of both models. If they give different answers, the same pair establishes ambiguity for this question too. If they agree, try to make their common answer fail. Which parts of the calculation did the observations fix? How far could the other parts move while preserving the observations and the causal assumptions? If even the most favourable value allowed by a bound would fall short, you can rule out reaching the target. To show it can be reached, exhibit a compatible construction or give another existence argument.
+
 A prior or added restriction may select among compatible answers; state which assumption selects the answer.
 
 #### MMP.15:4.6 - Return the sufficient result and propagate consequential changes
@@ -2640,6 +2642,20 @@ using a further independent random draw. Every probability lies between zero and
 Under $do(A=a)$, $U$ remains fair. Model I gives $\mu_0=0.35,\mu_1=0.65$; Model II gives $\mu_0=0.25,\mu_1=0.75$. Their effects are 0.30 and 0.50. Both satisfy the revised account, which permits the listed influences without requiring every permitted influence to be nonzero. Model II was excluded by the original no-direct-effect premise.
 
 The two models prove that the revised assumptions and available law do not identify the average effect. These are ambiguity witnesses, not discovered service mechanisms. More precise estimation of the same law cannot distinguish them. A substantive restriction might; further evidence is chosen by its value for the use.
+
+**Still in this example, what can we say about improvement?** An operator asks whether the gain exceeds 40 percentage points. The two models disagree, so the available information leaves that question open. Both predict a gain. Can we at least conclude that the command helps on average?
+
+Start with the half of the population that received command 1. Among them the success probability is $0.25(0.30)+0.75(0.90)=0.75$. Under command 1 that half therefore contributes $0.375$ to the population mean by consistency. The contribution from the other half lies between zero and $0.5$. Likewise, the half that received command 0 had success probability $0.75(0.10)+0.25(0.70)=0.25$. Under command 0 it contributes $0.125$ to the population mean. Thus
+
+$$
+0.375\leq\mu_1\leq0.875,\qquad
+0.125\leq\mu_0\leq0.625,\qquad
+-0.25\leq\Delta\leq0.75.
+$$
+
+**Can one model attain the two extremes needed for the lower bound together?** Keep $U$, the command selection and the retry mechanism as above. Keep Model II's completion probabilities whenever $A=U$. For $A\ne U$ set completion to zero if $A=1$ and to one if $A=0$. The observational command rule never gives $A\ne U$. These changes therefore preserve the entire observed law, including retries. Under intervention they give $\mu_1=0.375$ and $\mu_0=0.625$. Interchange zero and one on just those assignments. Now $\mu_1=0.875$ and $\mu_0=0.125$, attaining the upper bound. These constructions use the permission for completion to depend on both command and load in the revised account.
+
+**Return to the question.** The command could lower average success by 25 percentage points even though both initial models predict improvement. We can also rule out a gain above 75 points. To decide what one comparison settles, apply the proposed conclusion to each model. If the answers differ, the observations leave that question open. To establish an answer that holds throughout the class, find what constrains even the models you have yet to construct.
 
 #### MMP.15:5.3 - Transfer an experiment to another mixture of sites
 
@@ -2738,6 +2754,8 @@ The governing question is whether the available laws and defensible causal assum
 **Historical completeness anchor.** Shpitser and Pearl, *Identification of Joint Interventional Distributions in Recursive Semi-Markovian Causal Models* (AAAI 2006, UCLA report R-327), Figure 3 and the soundness/completeness argument, supply an algorithm that can return an expression or a graphical obstruction in its specified model class. This supports :4.3 and :4.5: failure of adjustment is not the general stopping rule, and a negative algorithmic result requires the matching completeness conditions. Check the model class before using such a result for a cyclic or selected model. [Source](https://ftp.cs.ucla.edu/pub/stat_ser/r327.pdf).
 
 **Several available laws rather than an invented joint law.** Tikka, Hyttinen and Karvanen, *Causal Effect Identification from Multiple Incomplete Data Sources: A General Search-based Approach* (2021; arXiv v5, 27 August 2021), §§2–3.4, develops do-search by retaining known distributions and deriving new ones with justified rules. This is adopted in :4.2–:4.3 when one adjustment formula or one complete observational law does not fit the information actually available. Its broader search costs more than a sufficient specialized derivation; its negative output has only the completeness scope established for the problem being solved. [Read version](https://arxiv.org/html/1902.01073v5).
+
+**What can still be decided under ambiguity?** [Imai, *Partial Identification*, slide 3](https://imai.fas.harvard.edu/teaching/files/bounds.pdf#page=3) separates the observed contribution to each intervention mean from the unknown response of the remaining population. We use that argument in :5.2 and construct the endpoints under the extra restrictions on the retry mechanism. [Duarte et al., *An Automated Approach to Causal Inference in Discrete Settings*](https://arxiv.org/abs/2109.13471) give a way to optimize over compatible processes when shared restrictions make separate bounds too loose. For a threshold question, a pair crossing the threshold or an outer bound that settles it can save that work.
 
 **Current extension of a familiar sufficient criterion.** Wu and Robeva, *Generalization of Pearl's Front-Door Criterion* (arXiv v1, 16 April 2026), §3, gives weaker sufficient graphical conditions for the same front-door functional and worked derivations outside the classical criterion. This reinforces the broader derivation route in :4.3 instead of rejecting an effect merely because a familiar criterion fails. The simple case in :5.2 needs only the classical sufficient conditions. The newer result concerns a particular functional in its stated graphical setting; it neither removes the need for subject justification nor supplies a complete test for every causal target. [Read version](https://arxiv.org/html/2604.15288v1).
 
@@ -4557,7 +4575,7 @@ The comparison supplies a condition for the release arrangement, not evidence th
 - **Situation:** A repeated calculation gathers all measurements in one place, while the measurements are already available to several teams.
 - **Question:** Can the teams return smaller contributions that preserve the required answer, and what must change when the recipient asks a different question?
 - **First useful result or blocker:** A proposed distributed procedure with a derivation of its preserved answer and its resource consequences, or the information the proposed summaries lose.
-- **Start with:** C.39.RQ for the receiving requirement, [MMP.21](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp21---compare-interacting-operations-through-mathematical-models) for the comparison, and [MMP.22](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp22---construct-a-way-of-working-through-mathematical-transformation) to turn the mathematical construction into a changed procedure.
+- **Start with:** C.39.RQ for the criterion set by the intended use, [MMP.21](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp21---compare-interacting-operations-through-mathematical-models) for the comparison, and [MMP.22](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp22---construct-a-way-of-working-through-mathematical-transformation) to turn the mathematical construction into a changed procedure.
 - **Stop or return:** Retain the current procedure when the new one has no worthwhile benefit. A changed required answer returns to the summary and recovery construction; if a team's capability or support changes, reconsider the affected allocation or support before relying on the procedure.
 
 **1. Choose the answer to preserve.** The recipient needs the mean of all included measurements, each with equal weight. The records have the same units and meaning. C.39.RQ retains those conditions when a team proposes sending local means instead of individual measurements.
@@ -4566,7 +4584,7 @@ The comparison supplies a condition for the release arrangement, not evidence th
 
 MATH.17 supplies an operation on summaries: represent a list by its sum and count, and combine two pairs by adding their respective components. This operation is associative. MATH.18 supplies the interpretation question: does summarizing a concatenated list give the same result as combining its summaries? Here both routes give the total sum and count. Division recovers the required mean when the total count is positive. The construction preserves this answer for any partition under the stated inclusion and weighting rules.
 
-**3. Construct the changed way of working.** MMP.22 now uses that mathematical result to propose local sum-and-count calculation followed by pair addition and division. Every included record must be counted once; each team must have its assigned records and deliver the pair before the result is needed. These are requirements on the changed procedure and its support. The algebra does not establish that the teams already have those capabilities or connections.
+**3. Construct the changed way of working.** MMP.22 now uses that mathematical result to propose local sum-and-count calculation followed by pair addition and division. This procedure gives the intended mean when the teams cover all the included records exactly once and the total count is positive. Can each team obtain its share of the records and deliver its pair in time? Check the actual arrangements for access and transfer.
 
 For k nonempty teams and N scalar measurements, the proposal transmits 2k scalar values instead of N, apart from any identifiers and communication overhead. It can reduce that transfer when N exceeds 2k, while adding local calculation and coordination. In the small example, four scalar values replace six. C.32.MWA.PP and C.11.MV compare that contribution with the total burden; equality of the mean alone does not establish practical improvement. Rounded computation needs its numerical error allowance.
 
@@ -4574,7 +4592,7 @@ For k nonempty teams and N scalar measurements, the proposal transmits 2k scalar
 
 **5. Reopen the construction when the required result changes.** The recipient now also needs the number of measurements greater than 3. Replacing the first list by (2,2,2,2) preserves its sum and count, hence the overall mean, but changes the total above 3 from four to two. The old pair cannot supply the new answer.
 
-MMP.21 returns this separating case to MMP.22. Add a local count above 3 to the summary and combine those counts by addition, or retain access to the original records. The former mean calculation remains valid. Here three values per team would again transmit six scalars, so the original reduction in their number disappears. A later change of threshold can require a different retained contribution again. C.39.RQ preserves the revised requirement, while A.3.2.DE describes the revised instruction.
+MMP.21 returns this separating case to MMP.22. Add a local count above 3 to the summary and combine those counts by addition, or retain access to the original records. The former mean calculation remains valid. Here three values per team would again transmit six scalars, so the original reduction in their number disappears. A later change of threshold can require a different retained contribution again. C.39.RQ helps identify the additional answer the recipient needs, while A.3.2.DE describes the revised instruction.
 
 ### MMP.21:6 - Bias-Annotation
 
@@ -4639,7 +4657,7 @@ These sources supply mathematical and computational modeling methods, not empiri
 ### MMP.21:12 - Relations
 
 - **MMP.10** supplies the required formulation and answer interpretation; **MMP.18** supplies a joint model when component exchange or shared dependence is still unresolved. Reuse either result within its scope.
-- **C.39.RQ** supplies situated requirements and their subjects. **C.32.MWA.PP** supplies the broader comparison and receives the derived consequence, moved burden and qualification.
+- **C.39.RQ** supplies criteria for this use and their subjects. **C.32.MWA.PP** supplies the broader comparison and receives the derived consequence, moved burden and qualification.
 - **B.1.5.CM** resolves a proposed Method whole into supported obtaining relations or a prospective account. Equality or composition of mathematical descriptions does not perform that work.
 - **MATH.17** constructs admissible operations and their composition laws. **MATH.18** constructs interpretations and tests what transfers between mathematical accounts.
 - **C.29**, with **C.29.1–.3** where needed, supplies subject correspondence, result transfer, computational formulation and realization.
@@ -4666,7 +4684,7 @@ Begin with the working difficulty, the proposed transformation and the consequen
 
 The result is a candidate with a stated practical change, its mathematical grounds and the conditions still needed in the work. A useful result can also be a changed description of the existing method, or a reason that the proposed transformation cannot supply the desired improvement. Such a conclusion can finish the present question.
 
-This method designs through a mathematical model. C.39.RQ supplies the situated requirements, C.32.MWA.PP and MMP.21 compare arrangements, and B.1.5.CM distinguishes a proposed way of working from a Method whose relations obtain. The mathematics is supplied by MATH or the relevant mathematical practice. The additional work here is to construct a practicable change from that mathematical result.
+This method designs through a mathematical model. C.39.RQ supplies criteria for this use, C.32.MWA.PP and MMP.21 compare arrangements, and B.1.5.CM distinguishes a proposed way of working from a Method whose relations obtain. The mathematics is supplied by MATH or the relevant mathematical practice. The additional work here is to construct a practicable change from that mathematical result.
 
 The reader needs an account of the work and enough mathematics to interpret the chosen transformation, or a collaborator who can explain its assumptions and consequence. Use mathematics that expresses the needed dependency; a small equation can be sufficient.
 
@@ -4847,7 +4865,7 @@ Methods are the subject of this design activity. Mathematical operations supply 
 
 The construction has two returns that must remain distinguishable. A mathematical transformation can improve the description or computation of an existing method. It can also suggest changed working operations. Reconstructing those operations, dependencies and conditions is what turns the latter into a method candidate.
 
-This method complements comparison: MMP.21 derives consequences of supplied arrangements, while this pattern creates a candidate through a mathematical transformation. MATH retains the mathematical constructions; C.39.RQ supplies situated requirements, C.32.MWA.PP compares practical arrangements, and A.3.1.MV preserves a consequential variant and its evidence.
+This method complements comparison: MMP.21 derives consequences of supplied arrangements, while this pattern creates a candidate through a mathematical transformation. MATH retains the mathematical constructions; C.39.RQ supplies criteria for this use, C.32.MWA.PP compares practical arrangements, and A.3.1.MV preserves a consequential variant and its evidence.
 
 ### MMP.22:11 - SoTA-Echoing
 
@@ -4864,7 +4882,7 @@ The serious alternative is to adapt a familiar method directly or use a redesign
 ### MMP.22:12 - Relations
 
 - **MMP.10** supplies a constraint formulation and its answer interpretation; **MMP.18** supplies a joint model when component exchange or shared dependence is unresolved. Reuse either result within its scope.
-- **C.39.RQ** supplies situated requirements and appraises a disputed criterion.
+- **C.39.RQ** supplies criteria for this use and appraises a disputed criterion.
 - **C.32.MWA.PP** compares arrangements; **MMP.21** constructs and interprets their mathematical comparison.
 - **B.1.5.CM** distinguishes a candidate account from obtaining Method relations.
 - **MATH.17** constructs operations and transformations of them; **MATH.18** compares accounts and preserved consequences.

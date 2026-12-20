@@ -51,7 +51,7 @@ To cite this edition: Anatoly Levenchuk, *Computational Thinking DPF*, [FPF Libr
 | 1 | [CMP.1 - Solve One Problem through Another or Transfer a Limit (Computational Reduction)](#cmp1---solve-one-problem-through-another-or-transfer-a-limit-computational-reduction) | Stable | reduction; solver reuse; input conversion; answer recovery; computability; complexity. Can this problem be solved through another one, and in which direction does a limit transfer? | C.29.2 for the required answer and computational model; MATH.17/.18 for composition and interpretation. |
 | 2 | [CMP.2 - Derive a Recursive Procedure from a Problem Decomposition](#cmp2---derive-a-recursive-procedure-from-a-problem-decomposition) | Stable | recursion; decomposition; induction; sufficient return; termination. What must smaller problems return so that their answers construct the required whole? | MATH.4/.12 for inductive or extracted constructions; C.29.2 for the computational formulation. |
 | 3 | [CMP.3 - Share and Schedule Repeated Subcomputations](#cmp3---share-and-schedule-repeated-subcomputations) | Stable | memoization; dynamic programming; sharing; dependency order; effects; storage; recomputation. Which repeated subcomputations can share an answer, in what order, and what should be retained or recomputed within the memory limit? | CMP.2 for the recurrence; CMP.10 for representation and operation costs. |
-| 4 | [CMP.4 - Construct Computational Search with Justified Exclusions](#cmp4---construct-computational-search-with-justified-exclusions) | Stable | search; branch and bound; pruning; witness; completeness; interruption. Which alternatives can be excluded while preserving the requested answer? | MATH.20 for bounds; CMP.5 for relaxation; MMP.10 for a subject constraint formulation when needed. |
+| 4 | [CMP.4 - Construct Computational Search with Justified Exclusions](#cmp4---construct-computational-search-with-justified-exclusions) | Stable | search; branch and bound; pruning; witness; completeness; interruption. Which alternatives can be excluded while preserving the requested answer? When can I discard an unsuccessful program that I might still extend (§4.3.1)? | MATH.20 for bounds; CMP.5 for relaxation; MMP.10 for a subject constraint formulation when needed. |
 | 5 | [CMP.5 - Bound an Optimum or Recover a Feasible Candidate through a Relaxed Problem](#cmp5---bound-an-optimum-or-recover-a-feasible-candidate-through-a-relaxed-problem) | Stable | relaxation; feasible recovery; upper and lower bounds; approximation. How can an easier problem improve or bound an answer to the original problem? | MATH.20 for comparison; CMP.4 for bounded search; CMP.8 for controlled approximation. |
 | 6 | [CMP.6 - Derive an Iterative Computational Update from Local Information](#cmp6---derive-an-iterative-computational-update-from-local-information) | Stable | local search; iterative update; neighborhood; step choice; noisy feedback; stopping. What does an admissible local change improve, and what follows on stopping? | MATH.10/.20/.21 for variation, bounds or convergence; CMP.7 for learning that needs an update. |
 | 7 | [CMP.7 - Construct a Learner from Examples and Feedback](#cmp7---construct-a-learner-from-examples-and-feedback) | Stable | learning algorithm; rule class; inductive restriction; feedback; training fit; generalization. Which rule should examples select, and what supports its further use? | CMP.4/.6 for selection or updating; MMP.7 for a modeled data source; C.11.DUA for consequential additional inquiry. |
@@ -1059,6 +1059,32 @@ Keep its scope simple enough to use. A consequence of the fixed problem can be r
 
 An observation that a branch was unpromising can guide ordering. Turning it into an exclusion requires the corresponding all-completions argument or an explicitly weaker heuristic conclusion. This is particularly relevant when a learned model proposes branches or estimates their value.
 
+##### CMP.4:4.3.1 - What can I still build from two unsuccessful programs?
+
+*What does each program leave in each case? Could the same next instruction expose a difference? What would be enough to choose between finished programs?*
+
+Use this when constructing a program from a finite set of operations. You want one sequence that works on a finite group of possible inputs. You can later ask which earlier observations would let you use different sequences for different groups ([C.39:4.3.4.2](https://fpf.tools/C.39:4.3.4.2)). You need the construction below only if a simpler argument leaves the choice open.
+
+**Construct the effects before comparing the verdicts.** Suppose each instruction acts on a finite state and has a unique successor wherever it is available. Include anything about the past that affects availability or the required result. At the end, the acceptable states can differ by input. Instructions can be freely concatenated subject to availability. Count one step per instruction. There is no further observation or branching within the sequence.
+
+1. Make one row for each possible input in the group. Write its starting state, what would count as success for this row and its current state. Start with the empty program. Its column of current states is the starting column.
+2. For each instruction available on **every** row, apply it down the current column to produce a successor column. Compare columns row by row. Keep a newly reached column with the column it came from and the instruction used. Explore in order of increasing length. Stop at the allowed length if there is a bound.
+3. If a column passes in every row, trace its predecessors back and reverse the instruction list. This gives a shortest sequence. If you need the other effects you could obtain, continue exploring. If an instruction cannot run on some rows, a group that excludes them might still use it. Repeat the search on that group before ruling it out.
+
+With `n` states and `m` rows there are at most `n^m` columns. Every permitted sequence follows a path from the starting column. Once two paths reach the same column, the same instructions are available and each will produce the same successor. The shorter path leaves at least as much of the length allowance. Keeping the first visit therefore suffices for a shortest witness. Exhaustion without a successful column establishes impossibility for the group under the stated limits. For a different cost measure, preserve the costs that can affect the choice. If you need all shortest programs, retain alternative predecessors at equal length and finish checking the first length that yields a solution. Recover all paths to every successful column at that length. Ignore longer paths even if you have already put them in the queue.
+
+**Why keep the row identities?** When different starts call for different results, two programs can reach the same set of states and assign them to different inputs. When every row has the same goal and only the current states matter, a set of possible states can suffice. If you later want to split the inputs, you may have to recover the correspondence.
+
+**Can I keep less?** Try replacing each state by the answer to “Would stopping here work?” This can settle whether to use a *finished* program. To build on a prefix, try the same next instruction after both prefixes. Two failures can now yield a failure and a success. To find exactly which distinctions matter for each row, apply [MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1) with that row's success test and the available instructions. Refine groups of states whenever the same instruction would take members to different groups. Keep the instruction and the earlier reason for the split. Together they give a continuation that exposes the difference. A split made because an instruction is unavailable on one side already has its witness.
+
+The resulting groups preserve that row's answer and availability after every continuation. They may distinguish more than necessary for one bounded search or one group of inputs. To check whether a distinction matters **for the group**, apply the same refinement to the graph of columns with the joint success test and jointly available instructions. For a remaining limit of `k` steps, compare stopping now, then compare which instructions can run next and the results of the comparison for `k−1` steps after each. At zero compare only stopping. This bounded test preserves the ability to try the same suffix and obtain the same verdict within the allowance.
+
+**What survives a change?** With the same operations, test a new goal on the retained columns if the recorded states still determine success for each input. If you stopped after the first success, recover the unexplored alternatives too.
+
+**Example of losing a fact about the path.** A counter cycles from 0 through 5 and back to 0. Starting at 0 with six steps available, stopping at once and making one circuit leave the same number. Now the goal is to return to 0 after visiting 3. A search that kept only the shortest way to each number has dropped the solution. Record whether 3 has been visited as part of the state and repeat the search.
+
+**For a revised task**, recover any new fact that can affect the answer before reusing an earlier exclusion. If you grouped programs by tests on a sample, a new input can separate old groups. Retain enough to recover candidates or regenerate them before ruling out a solution on the enlarged domain. Compare the cost of keeping alternatives with the cost and feasibility of rebuilding them ([CMP.10:4.3](https://fpf.tools/CMP.10:4.3)).
+
 #### CMP.4:4.4 - Choose the exploration order for the next useful result
 
 Maintain the unprocessed partial states. Depth-first exploration retains relatively little state; an order based on bounds can tighten the remaining optimum range; a feasibility heuristic can obtain an incumbent early. Choose according to the result and resources needed now.
@@ -1107,6 +1133,12 @@ Three tasks A, B and C must occupy slots 0 or 1. Every pair conflicts, so confli
 
 If a third slot 2 becomes available, the earlier impossibility no longer applies. The construction `A=0, B=1, C=2` is feasible. An implementation reusing conflicts learned under the two-slot domain must retain or reconsider that domain assumption. Searching faster with an obsolete conflict would prevent the useful new answer.
 
+#### CMP.4:5.3 - Keep the difference between failures
+
+**Example of extending a program.** A display advances by one position round the cycle `0, 1, 2, 3, 4, 5, 0`. It starts at 2 and must finish at 1 or 4 in at most two steps. The empty program leaves 2. One advance leaves 3. Both fail if we stop. If we merge them on that verdict and keep only the shorter program, another advance takes us back to a verdict we already rejected. Yet one advance from 3 reaches 4. The witness for separating the two states is a single advance. From position 2 the two advances fit the allowance.
+
+**Back to the search.** The argument for merging used the answer at the end of a program while the search could still extend it. [Library.Reference §7.3.5](https://fpf.tools/Library.Reference:7.3.5) develops the same task for an unknown starting position and a choice of what to observe.
+
 ### CMP.4:6 - Bias-Annotation
 
 An early good answer can make unvisited alternatives seem irrelevant. That is a valid stopping choice when the recipient needs only a satisfactory candidate; it does not itself justify an optimum claim. Conversely, insisting on exhaustion can waste resources after further improvement no longer matters.
@@ -1120,6 +1152,7 @@ Examine a bound’s direction and scope. The relevant distinction is what the bo
 - The use of equality, symmetry, dominance and duplicates matches the request for one answer, all answers or a count.
 - The incumbent is admissible; each bound has the correct direction and computational support for its use.
 - Learned consequences retain assumptions that limit their reuse.
+- When merging partial programs, check what the same continuation could do after each, within the remaining allowance. Can a discarded program still lead to a required answer that would otherwise be lost?
 - Interrupted work remains represented in the pending possibility, and the returned conclusion matches what was completed.
 - Additional pruning or assurance work is chosen for its useful effect.
 
@@ -1148,6 +1181,8 @@ MATH.20 supplies the mathematical bound. CMP.5 constructs a relaxed problem that
 ### CMP.4:11 - SoTA-Echoing
 
 [Erickson, *Algorithms*, chapter 2](https://jeffe.web.engr.illinois.edu/teaching/algorithms/book/02-backtracking.pdf) develops recursive exploration of choices. Adopt the separation between a partial choice, its extensions and the recursively obtained answer. The present synthesis adds the result-sensitive treatment of branch bounds, interrupted search and changed assumptions.
+
+[Alur, Radhakrishna and Udupa (2017)](https://arjunradhakrishna.github.io/publications/tacas2017.pdf#page=8) retain which input points a term covers when building a decision tree. [Frankel et al. (2026)](https://steuwer.info/files/publications/2026/FMCAD-2026.pdf#page=1) keep programs grouped by observations and refine the groups as new counterexamples arrive. For §4.3.1 distinguish three uses. Where a completed candidate succeeds helps select it. What each prefix leaves on each input determines how it can be extended. Recoverable alternatives matter if the comparison changes. The finite construction here uses the full stated input group. Passing on a sample alone gives no such guarantee.
 
 The primary report [*The SCIP Optimization Suite 10.0*](https://optimization-online.org/wp-content/uploads/2025/11/scipopt-100.pdf) describes current mathematical-programming search and a numerically rigorous mode combining rational and directed-rounding computation. Adopt its substantive lesson that a bound's mathematical direction must survive its computation. The additional cost and supported problem classes limit when that mode is appropriate. This pattern neither requires a solver certificate for ordinary search nor treats a floating-point estimate as an unconditional exclusion.
 
@@ -2378,6 +2413,8 @@ Include preprocessing and advice where they depend on the input. If preprocessin
 
 State whether the bound concerns worst-case or expected cost, deterministic or randomized computation, and exact or error-tolerant answers. For randomization, say whether the error guarantee holds on every input and which randomness is available. These quantifiers determine the argument.
 
+Distinguish three promises about the number of observations. Will the new procedure use fewer on average? Will it lower the largest count? Will it save observations on some inputs without using more on **any** input? For the last question, start with what the current procedure uses on each input ([MMP.8:4.3](https://fpf.tools/MMP.8:4.3)).
+
 #### CMP.11:4.2 - Construct alternatives that the available observations have not separated
 
 A transcript is the sequence of replies, messages and observations available to the procedure at its next choice. Consider the admitted inputs consistent with that transcript. For an exact value, two such inputs with different values prevent a deterministic procedure from returning a correct value on both. For a choice among several acceptable outputs, a single output returned at this point must be acceptable on every input still possible.
@@ -2393,12 +2430,28 @@ An unused reply pattern entails no obligation to return an answer for the stated
 Use the form that fits the access:
 
 - **Adversary:** for every allowed deterministic query strategy limited to the proposed budget, exhibit a reachable stopping point, or follow its queries until it uses up the budget, with no common acceptable output for the remaining inputs. Two inputs requiring different exact values are sufficient. Failure of a particular querying strategy establishes a limit for that strategy.
-- **Counting:** if each observation has at most b possible replies, q observations have at most `b^q` transcripts. If N input classes require mutually different outputs, then `b^q≥N`, giving `q≥log_b N` for a worst-case depth bound.
+- **Counting:** for inputs with the same initial information, a deterministic procedure making at most q observations with at most b replies each has at most `b^q` completed transcripts. If N of those inputs need mutually different answers and `b ≥ 2`, then `q ≥ log_b N`.
 - **State or message collision:** with fewer than N distinguishable retained states or messages, two of N necessary input classes collide. A shared continuation then forces an error.
 
 Establish that each constructed transcript is consistent with at least one admitted input. An adversary that combines incompatible answers proves nothing about the admitted inputs. A counting argument needs output-distinct classes, not merely many syntactically different inputs.
 
 When an algorithm already provides an upper bound in the same model, compare the two. Matching orders of growth can establish asymptotic optimality for that model. A gap locates remaining room for a better construction or a stronger argument; it is not itself proof that the current algorithm is improvable.
+
+**Can I save a question on one input without asking more on another?** Suppose you need to identify exactly which of a finite set of inputs you have. The procedure is deterministic. Each test gives a reliable yes or no, determined by the input and the tests performed so far.
+
+First group the inputs by what you already know when you start counting. Work within one group at a time. From then on, the only clues you get are the replies to the tests you count. Count each test once.
+
+Give each input a limit on the number of questions. To try to improve on a procedure, start with its actual counts. Lower one positive count by one and leave the others unchanged. Can any procedure meet all these limits? If this fails, restore the old counts and try lowering another. Any improvement that saves questions somewhere without costing more elsewhere will meet at least one of these sets of limits.
+
+**Why does stopping early matter?** Imagine all strings of yes/no replies as long as the largest limit. If a procedure that meets the limits stops after d replies, every string with that beginning leads to the same answer. No other input in the group can use any of those strings. Stopping there takes up a fraction `1/2^d` of all the strings. To finish within k questions on a given input, allow at least `1/2^k` for it. If these fractions add up to more than one, no choice of yes/no questions can meet the limits. This is the binary Kraft inequality applied to the limits.
+
+When the fractions for the old counts already sum to one, **saving a question on any one input means asking at least one more on another**. You can see this directly when, at every question the old procedure asks, both replies are still possible among the inputs that fit all earlier replies. Follow any string until the procedure stops. Each successive reply still fits some input, so the completed sequences account for every string. If instead a reply was predictable, check whether you can omit that test. Performing it might still make a later observation possible.
+
+**Derive questions from the limits.** If you can test membership in any subset in one question and the fractions sum to at most one, you can construct a procedure. Take the inputs in order of increasing limit. For each input, assign a string of k bits, where k is its limit. Choose one that starts with none of the strings already assigned. Each earlier assignment excludes a whole number of k-bit strings, and the remaining fraction is at least `1/2^k`, so at least one string is still free. For each bit position in turn, ask whether the unknown input belongs to the group with a 1 in that position. Keep the matching group and repeat until only one input remains.
+
+**Can the performer make those observations?** With a restricted choice of tests, work out what each test would leave to do. Each reply has half the strings available when you ask a question. Add the fractions for the inputs giving that reply. If either sum exceeds one half, try a different test.
+
+For a test that fits, reduce each remaining limit by one. Repeat the check separately for each possible reply, using the tests available after that reply. Stop when only one input remains. If a limit reaches zero with two or more inputs still possible, or no test works, go back and try another choice. To rule out all procedures, account for every allowed choice. To devise a new test, find where the available choices fail. Which groups would fit on each side there? Check how you could finish in each group (§5.4).
 
 #### CMP.11:4.4 - Handle randomization and average cost with their own argument
 
@@ -2450,6 +2503,16 @@ One agent has an n-bit string x and sends one fixed-length binary message to ano
 
 If a one-sided error is allowed, fix the two inputs independently of the public random choices. In each of k rounds the agents share a fresh uniform n-bit mask with independent fair bits. The sender transmits the parity of x on the selected positions. The receiver compares it with the parity of y on those positions. A mismatch certifies inequality. For a fixed unequal pair, condition on all mask bits except one where the strings differ. The remaining fair bit makes the parities agree with probability 1/2. Equal strings always pass. An unequal pair passes all k independent rounds with probability `2^-k`. This protocol uses k message bits, kn shared random bits and local parity computations. If inputs may be chosen after seeing the masks, the per-pair bound no longer follows. If sending x itself fits the budget, the agents can obtain an exact answer without random choices.
 
+#### CMP.11:5.4 - Improve the worst case or protect each case?
+
+For example, exactly one of four records A, B, C and D has changed. The task is to identify it. The initial report leaves all four possible. A query checks one record for change. Check A, then B, then C, stopping at the first yes. Three negative replies identify D. The counts by changed record are `1, 2, 3, 3`.
+
+Can we save a query on any record without spending an extra query on another? The fractions in §4.3 add up to `1/2 + 1/4 + 1/8 + 1/8 = 1`. Even unrestricted yes/no queries cannot deliver that improvement.
+
+Now aim to finish in two queries for every record. The four fractions are each `1/4`. Every possible first check of a single record leaves three records after a no. Their combined `3/4` exceeds the half available. This tells us what to build. A first query must separate two pairs. If a change index can report whether either A or B changed, check A after a yes and C after a no. All counts become two. The worst count falls from three to two, but A now takes two queries instead of one.
+
+Suppose instead that the initial report already tells you which pair contains the changed record. Now one query suffices within each pair. Count the work of preparing that report when comparing total costs. For a claim about time saved, include the time spent maintaining the index and answering each kind of query (§4.1).
+
 ### CMP.11:6 - Bias-Annotation
 
 The word “impossible” can obscure the condition that makes a lower bound true. Each example states an access model and then changes a premise to construct a different result. These are algorithmic limits; interpreting a computed object as a subject property and realizing operations physically remain separate questions.
@@ -2457,7 +2520,7 @@ The word “impossible” can obscure the condition that makes a lower bound tru
 ### CMP.11:7 - Conformance Checklist
 
 - Inputs, promises, observations, preprocessing and required outputs are specified.
-- The cost and error claim has explicit worst-case, expected or probabilistic quantifiers.
+- Specify the cost and error guarantees, including what is bounded on every run and what is averaged over a stated distribution. Distinguish a common observation limit from a separate limit for each input.
 - For an information lower bound, identify a reachable set of replies where the procedure must answer and the compatible inputs have no common acceptable output. A cost bound for computing or writing a known answer needs its own argument. A lower bound for every allowed procedure covers the choices it can make before it must answer. An ambiguous intermediate reply alone leaves it free to ask another permitted question.
 - The adversary, counting or collision argument covers adaptive behavior allowed by the model.
 - Randomized claims use an argument valid for randomization and the stated cost convention.
@@ -2488,6 +2551,8 @@ The access model belongs in the claim because it determines the observations ava
 ### CMP.11:11 - SoTA-Echoing
 
 How can a performance limit cover procedures not yet invented? **Adopt** the decision-tree construction in [Morin's comparison-sorting analysis](https://opendatastructures.org/newhtml/ods/latex/sorting.html), in :4.2–4.3 and :5.2. It overcomes the limit of timing or analyzing only the current algorithm by counting distinctions every comparison procedure must make. Direct performance analysis remains the cheaper sufficient method when the question concerns only that implementation. A new access primitive, key promise or output requirement reopens the universal comparison claim.
+
+**Adapt** [Gallager’s treatment of the Kraft inequality and its converse, Theorem 2.3.1](https://ocw.mit.edu/courses/6-450-principles-of-digital-communications-i-fall-2006/5fd6b5c839a76dd0c52d8480c3dad224_book_2.pdf#page=8) to different query limits on individual cases (§4.3). A completed reply sequence serves as a codeword. [Filmus and Mehalel](https://arxiv.org/abs/2106.01737) ask which sets of questions suffice to minimize an expected count. Here we check the questions a performer can ask against a separate limit for each case. The code construction alone settles feasibility when arbitrary subset queries are available. Restricted access calls for the additional test in §4.3.
 
 For randomized access, **adopt** the explicit separation of deterministic, zero-error, bounded-error and expected-cost models in [Blais's *Randomized Complexity*, query-complexity treatment](https://cs.uwaterloo.ca/~eblais/cs860/w25/queryseparations), for :4.1 and :4.4. The coupled proof in :5.1 supplies its own bound rather than transferring a deterministic adversary unchanged. A direct coupling is lighter than a general minimax argument when it settles the limit; an input-distribution or stronger information method is useful when the simple pair does not. Changed promises, error or cost quantifiers reopen that selection.
 
